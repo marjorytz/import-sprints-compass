@@ -41,11 +41,11 @@ As principais diferenças entre os dois e qual seria considerado melhor para cad
 * Vantagens: Manutenção, escalabilidade;
 * Desvantagens: Complexidade adicional, entendimento da arquitetura.
 
-![Monolito e Microsserviços](/assets/dia_1/monolithic-microservices.jpg)
+![Monolito e Microsserviços](/Sprint_2/assets/dia_1/monolithic-microservices.jpg)
 
 **Introdução a APIs**
 
-![APIs](/assets/dia_1/APIs.jpg)
+![APIs](/Sprint_2/assets/dia_1/APIs.jpg)
 
 *O que é?* <br>
 *Interface de Programação de Aplicações* refere-se a serviços que são uma forma de **integrar sistemas** possibilitando benefícios como a segurança dos dados, facilidade no intercâmbio entre informações com diferentes linguagens de programação e a monetização de acessos.
@@ -79,11 +79,11 @@ HTTP ou *Hyper Text Transfer Protocol*, é um protocolo usado para obter recurso
 *Verbos HTTP e Status Code*
 
 **Verbos HTTP**
-![Verbos HTTP](/assets/dia_1/status_code.jpg)
+![Verbos HTTP](/Sprint_2/assets/dia_1/status_code.jpg)
 *Função de cada verbo*
 
 **Famílias Status Code**
-![Famílias Status Code](/assets/dia_1/status_code.jpg)
+![Famílias Status Code](/Sprint_2/assets/dia_1/status_code.jpg)
 
 ### Análise de Requisitos de Software com Histórias de Usuários
 Como criar as Histórias de Usuários.
