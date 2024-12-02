@@ -14,7 +14,7 @@ Gerar qualidade não é somente testar o software, é garantir que a solicitaç�
 *Teste e Depuração* <br>
 Teste -> Depuração do Código -> Testes de confirmação
 
-![Teste e Depuração](/assets/fundamentos_de_teste.jpg)
+![Teste e Depuração](/Sprint_1/assets/fundamentos_de_teste.jpg)
 
 *Eficiência x Eficácia* <br>
 O desafio do teste de software é alcaçar a *Eficácia* e a *Eficiência*.
@@ -51,7 +51,7 @@ Mais qualidade = Produção mais rápida = Mais produtividade
 
 **Atividades e Tarefas de teste**
 
-![Atividades e Tarefas de teste](/assets/atividades_teste.jpg)
+![Atividades e Tarefas de teste](/Sprint_1/assets/atividades_teste.jpg)
 
 *Planejamento do teste* <br>
 Etapa para definis os propósitos e a abordagem do teste. Criação do plano de teste.

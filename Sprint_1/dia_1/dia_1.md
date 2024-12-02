@@ -9,7 +9,7 @@ No primeiro dia foram feitos resumos sobre a Matriz de Eisenhower e a utilizaç�
 
 * Evita a perda de tempo com as tarefas que possuem menos importância ou menos urgentes;
 
-![Matriz de Eisenhower](/assets/Matriz-de-Eisenhower.png)
+![Matriz de Eisenhower](/Sprint_1/assets/Matriz-de-Eisenhower.png)
 
 **Vantagens:**
 * Priorização de tarefas mais urgentes e importantes para a empresa;

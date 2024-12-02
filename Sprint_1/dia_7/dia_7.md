@@ -3,7 +3,7 @@ O sexto dia será sobre o Back-End desses fundamentos de software . Teremos a pi
 
 ### Fundamentos do Teste de software - Back-End
 
-![Ciclo de desenvolvimento juntamente com o ciclo de testes](/assets/testes_desenvolvimento.jpg)
+![Ciclo de desenvolvimento juntamente com o ciclo de testes](/Sprint_1/assets/testes_desenvolvimento.jpg)
 
 * Planejamento de Projeto: Planejar os testes desde o início do projeto;
 
@@ -11,7 +11,7 @@ O sexto dia será sobre o Back-End desses fundamentos de software . Teremos a pi
 
 **Pirâmide de Testes**
 
-![Pirâmide de Testes](/assets/piramide_de_testes.jpg)
+![Pirâmide de Testes](/Sprint_1/assets/piramide_de_testes.jpg)
 
 * Teste unitário: Verificam o funcionamento da menor unidade de código testado da aplicação.
 

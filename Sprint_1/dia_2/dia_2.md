@@ -36,7 +36,7 @@ A comunicação é essencial no Scrum, por isso temos o “Daily Scrum”. Ele �
 
 Depois que a Sprint acaba ocorre a “Sprint Review”, onde a equipe apresenta seus resultados. Nesta etapa os resultados devem ser comparados com o início da Sprint.
 
-![Projeto no Proj4me](/assets/Scrum.jpg)
+![Projeto no Proj4me](/Sprint_1/assets/Scrum.jpg)
 
 ## Autor
 

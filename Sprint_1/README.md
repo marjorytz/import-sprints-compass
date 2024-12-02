@@ -13,7 +13,7 @@ No primeiro dia foram feitos resumos sobre a Matriz de Eisenhower e a utilizaç�
 
 * **Divisão;**
 
-![Matriz de Eisenhower](/assets/Matriz-de-Eisenhower.png)
+![Matriz de Eisenhower](/Sprint_1/assets/Matriz-de-Eisenhower.png)
 
 ### Git e GitLab
 * **Git:** É um sistema distribuído opensource (software de livre utilização) de controle de versão.
@@ -39,7 +39,7 @@ No segundo dia temos o resumo de um curso visto na Udemy Fundamentos do SCRUM Ag
 
 * **Principais artefatos da metodologia;**
 
-![Projeto no Proj4me](/assets/Scrum.jpg)
+![Projeto no Proj4me](/Sprint_1/assets/Scrum.jpg)
 
 ## Dia 3 e 4:
 Para o terceiro e quarto dia temos mais um curso na Udemy "Início Rápido em Teste e QA" onde veremos a seção 1 até "Débito Técnico" e a seção 2 completa. Esses dias serão em conjunto com o dia 5 onde também continuaremos o curso e veremos mais alguns conteúdos complementares como, Fundamentos do teste de software, Myers e o princípio de pareto e o Back-End. O curso é introdutório na área de QA e de Testes, ele explica qual o papel do QA, quais são os sete pilares do teste de software, o curso também oferece dicas de como destacar-se no mercado de trabalho.
@@ -98,7 +98,7 @@ No dia 5 continuamos no conteúdo de fundamentos de teste de software, fiz um re
 *Teste e Depuração* <br>
 Teste -> Depuração do Código -> Testes de confirmação
 
-![Teste e Depuração](/assets/fundamentos_de_teste.jpg)
+![Teste e Depuração](/Sprint_1/assets/fundamentos_de_teste.jpg)
 
 *Eficiência x Eficácia* <br>
 O desafio do teste de software é alcaçar a *Eficácia* e a *Eficiência*.
@@ -132,7 +132,7 @@ Mais qualidade = Produção mais rápida = Mais produtividade
 
 **Atividades e Tarefas de teste**
 
-![Atividades e Tarefas de teste](/assets/atividades_teste.jpg)
+![Atividades e Tarefas de teste](/Sprint_1/assets/atividades_teste.jpg)
 
 *Planejamento do teste;* <br>
 
@@ -158,13 +158,13 @@ O sexto dia será sobre o Back-End desses fundamentos de software . Teremos a pi
 
 ### Fundamentos do Teste de software - Back-End
 
-![Ciclo de desenvolvimento juntamente com o ciclo de testes](/assets/testes_desenvolvimento.jpg)
+![Ciclo de desenvolvimento juntamente com o ciclo de testes](/Sprint_1/assets/testes_desenvolvimento.jpg)
 
 * Planejamento de Projeto;
 
 **Pirâmide de Testes**
 
-![Pirâmide de Testes](/assets/piramide_de_testes.jpg)
+![Pirâmide de Testes](/Sprint_1/assets/piramide_de_testes.jpg)
 
 * Teste unitário;
 
@@ -201,13 +201,13 @@ SQL (*Structured Query Language*) é uma linguagem declarativa, especifica-se o 
 Esse recurso permite juntarmos dados de tabelas distintas, a fim de enriquecer os dados retornados pros usuários.
 
 * Inner Join:<br>
-![Inner Join](/assets/assets_sql/inner_join.jpg)
+![Inner Join](/Sprint_1/assets/assets_sql/inner_join.jpg)
 * Left Join:<br>
-![Left Join](/assets/assets_sql/left_join.jpg)
+![Left Join](/Sprint_1/assets/assets_sql/left_join.jpg)
 * Right Join:<br>
-![Right Join](/assets/assets_sql/right_join.jpg)
+![Right Join](/Sprint_1/assets/assets_sql/right_join.jpg)
 * Full Join:<br>
-![Full Join](/assets/assets_sql/full_join.jpg)
+![Full Join](/Sprint_1/assets/assets_sql/full_join.jpg)
 
 ## Dia 8:
 No oitavo dia teremos a linguagem NoSQL, é uma forma de trabalhar com bancos de dados não relacionais, ou seja, que armazenam dados de forma diferente das tabelas relacionais, fiz anotações sobre os principais comandos e a resolução dos exercícios.
@@ -359,7 +359,7 @@ Proteção da informação ao usar Inteligência Artificial.
 
 **AI -> ML -> DL**
 
-![Diferenças entre AI, ML e DL](/assets/AI-ML-DL.jpg)
+![Diferenças entre AI, ML e DL](/Sprint_1/assets/AI-ML-DL.jpg)
 
 
 **Generative AI**<br>
