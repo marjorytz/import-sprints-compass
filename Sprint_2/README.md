@@ -79,11 +79,44 @@ HTTP ou *Hyper Text Transfer Protocol*, é um protocolo usado para obter recurso
 *Verbos HTTP e Status Code*
 
 **Verbos HTTP**
-![Verbos HTTP](/Sprint_2/assets/dia_1/status_code.jpg)
+![Verbos HTTP](/Sprint_2/assets/dia_1/verbos_http.jpg)<br>
 *Função de cada verbo*
 
 **Famílias Status Code**
 ![Famílias Status Code](/Sprint_2/assets/dia_1/status_code.jpg)
+
+1. Respostas Informativas (1xx):
+
+    1.1. *100 Continue:* Indica que o servidor recebeu os cabeçalhos da solicitação e o cliente deve prosseguir enviando o corpo da solicitação.
+    
+    1.2. *101 Switching Protocols:* O servidor concorda em alterar o protocolo conforme solicitado pelo cliente.
+
+
+2. Respostas Bem-Sucedidas (2xx):
+
+    2.1. *200 OK:* A solicitação foi bem-sucedida e o servidor retornou os dados solicitados.
+    2.2. *201 Created:* Um novo recurso foi criado como resultado da solicitação.
+    2.3. *202 Accepted:* A solicitação foi recebida, mas ainda não foi processada.
+    2.4. *204 No Content:* A solicitação foi bem-sucedida, mas não há conteúdo para retornar.
+
+3. Mensagens de Redirecionamento (3xx):
+
+    3.1. *301 Moved Permanently:* O recurso solicitado foi movido permanentemente para uma nova URL.
+    3.2. 302 Found: O recurso solicitado foi encontrado, mas em uma URL diferente.
+    3.3. 304 Not Modified: O recurso não foi modificado desde a última solicitação.
+
+4. Erros do Cliente (4xx):
+
+    4.1. *400 Bad Request:* A solicitação contém sintaxe inválida ou não pode ser processada.
+    4.2. *401 Unauthorized:* O cliente deve se autenticar para obter a resposta solicitada.
+    4.3. *403 Forbidden:* O cliente não tem permissão para acessar o recurso solicitado.
+    4.4. *404 Not Found:* O recurso solicitado não foi encontrado no servidor.
+
+5. Erros do Servidor (5xx):
+
+    5.1. *500 Internal Server Error:* O servidor encontrou uma condição inesperada que o impediu de atender à solicitação.
+    5.2. *502 Bad Gateway:* O servidor, atuando como gateway ou proxy, recebeu uma resposta inválida do servidor upstream.
+    5.3. *503 Service Unavailable:* O servidor está temporariamente incapaz de processar a solicitação devido a manutenção ou sobrecarga.
 
 ### Análise de Requisitos de Software com Histórias de Usuários
 Como criar as Histórias de Usuários.
@@ -99,4 +132,15 @@ Uma História de Usuário precisa ser:
 * Testável: Possui critérios de aceitação e exemplos que validem esses critérios.
 
 **O que é Example Mapping (Mapeamento de Exemplos)**
+Técnica utilizada para identificar as coisas que estão ocultas na história de usuários, conceito dos 3 amigos:
 
+* Cliente;
+
+* Desenvolvedor;
+
+* Testador
+
+3 visões diferentes que devem trabalhar em conjunto.
+
+Exemplo de uma história de usuário no *Example Mapping*.
+![Exemplo de História](/Sprint_2/assets/dia_1/mapping.jpg)
