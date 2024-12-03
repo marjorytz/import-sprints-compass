@@ -46,8 +46,6 @@ As principais diferenças entre os dois e qual seria considerado melhor para cad
 
 **Introdução a APIs**
 
-![APIs](/Sprint_2/assets/dia_1/APIs.jpg)
-
 *O que é?* <br>
 *Interface de Programação de Aplicações* refere-se a serviços que são uma forma de **integrar sistemas**.
 
@@ -151,9 +149,6 @@ Técnica utilizada para identificar as coisas que estão ocultas na história de
 
 3 visões diferentes que devem trabalhar em conjunto.
 
-Exemplo de uma história de usuário no *Example Mapping*.
-![Exemplo de História](/Sprint_2/assets/dia_1/mapping.jpg)
-
 ## Dia 2:
 No segundo dia vimos sobre o Swagger, que é uma descrição dos recursos que podem ser utilizados dentro de uma API, aprofundamento dos conhecimentos sobre APIs Rest.
 
@@ -182,3 +177,53 @@ Link para acesso: [Catálogo](https://www.gov.br/conecta/catalogo/)
 **Site de APIs Públicas** 
 
 Link para acesso: [Public APIs — Dev Resources](https://publicapis.dev)
+
+## Dia 3:
+No terceiro dia iremos ver sobre Validações e Boas práticas para testes de APIs, os conteúdos desse dia falam basicamente que testar APIs envolve validar métodos HTTP como GET, POST, PUT, PATCH e DELETE. As boas práticas incluem compreender o projeto, estudar a documentação, validar funcionalidades e verificar a segurança. Testes funcionais, focados na perspectiva do usuário, avaliam entradas, processamento e respostas, verificando o cumprimento de regras de negócio, como permissões específicas. Erros no back-end podem ser classificados por gravidade, prioridade e risco, e frequentemente surgem de documentação falha ou massa de dados inadequada, sendo essencial descrever suas características para rápida resolução.
+
+### Validações e Boas práticas para testes de APIs
+
+**Quais validações realizar em uma API**
+
+* GET: Obter dados e informações do servidor;
+
+* POST: Enviar ou criar dados no servidor;
+
+* PUT: Atualizar dados completamente;
+
+* PATCH: Atualizar dados parcialmente;
+
+* DELETE: Excluir dados do servidor.
+
+**Boas práticas para testar APIs**
+
+* Entender o projeto;
+
+* Documentação;
+
+* Validação;
+
+* Segurança.
+
+**Testes Funcionais** <br>
+Também conhecidos como testes “caixa-preta”. Eles refletem a ótica do usuário, sem levar em conta os detalhes da construção do software. 
+
+Testes que validam a função do software, função inclui: dados de entrada, processamento e dados de resposta.
+
+Tentar validar se aquela função foi executada corretamente.
+
+Dados são enviados e se obtém uma resposta.
+
+### Tipos de erros (Back-End)
+
+* Gravidade: Grau do dano em que o bug pode causar;
+
+* Prioridade: O quão rápido ou o quão perfeitamente o bug é erradicado;
+
+* Risco: Qualquer evento improvável ou incerto com qualquer impacto positivo ou negativo.
+
+Quando qualquer erro for identificado, se deve descrever sua *Gravidade*, *Prioridade* e *Risco*.
+
+* Causado por documentação: Documentação mal escrita, requisitos que geram dúvidas, entre outros.
+
+* Causado por massa de dados: Usado para validar e avaliar a aceitabilidade dos limites operacionais.

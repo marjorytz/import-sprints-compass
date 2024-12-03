@@ -46,7 +46,7 @@ Informações que o usuário da API deve fornecer para que ela possa processar a
 Exemplo:
 ```json
 { 
-	"name": "Thiago", 
+    "name": "Thiago", 
     "age": 18, 
     "email": "thiago@mail.com"
 }
