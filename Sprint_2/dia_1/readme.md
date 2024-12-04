@@ -19,6 +19,10 @@ Visualização dos materiais sobre Gerenciamento de projetos no Gitlab e leitura
 
 * Rótulos: Rótulos das tarefas, de que tipo é cada tarefa, por exemplo, rótulos de backend, frontend, desing, entre outros. Servem principalmente para filtrar tarefas.
 
+**Issues no GitLab**
+
+![Issues GitLab](/Sprint_2/assets/dia_1/boards_gitlab.jpg)
+
 **Definition of Ready (DoR) – Mais qualidade no Product Backlog**
 
 Significa a “Definição de preparado”, Basicamente são pré-requisitos de um backlog, para que seja considerado apto para iniciar o desenvolvimento. 
@@ -91,7 +95,6 @@ HTTP ou *Hyper Text Transfer Protocol*, é um protocolo usado para obter recurso
     1.1. *100 Continue:* Indica que o servidor recebeu os cabeçalhos da solicitação e o cliente deve prosseguir enviando o corpo da solicitação.
     
     1.2. *101 Switching Protocols:* O servidor concorda em alterar o protocolo conforme solicitado pelo cliente.
-
 
 2. Respostas Bem-Sucedidas (2xx):
 

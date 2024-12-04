@@ -90,7 +90,6 @@ HTTP ou *Hyper Text Transfer Protocol*, é um protocolo usado para obter recurso
     
     1.2. *101 Switching Protocols;*
 
-
 2. Respostas Bem-Sucedidas (2xx):
 
     2.1. *200 OK;* 
@@ -227,3 +226,52 @@ Quando qualquer erro for identificado, se deve descrever sua *Gravidade*, *Prior
 * Causado por documentação: Documentação mal escrita, requisitos que geram dúvidas, entre outros.
 
 * Causado por massa de dados: Usado para validar e avaliar a aceitabilidade dos limites operacionais.
+
+## Dia 4:
+No quarto dia vimos sobre o Planejamento de Testes, principalmente sobre o Plano de Teste. O Plano de Teste é um documento que orienta as atividades do processo de testes, definindo objetivos, motivos, cronogramas, responsáveis e recursos necessários. Ele ajuda a alinhar as ações da equipe de testes e a comunicar a estratégia para stakeholders externos. Um plano de teste inclui informações como nome do projeto, resumo, funcionalidades a serem testadas, local e recursos necessários, critérios, riscos, cronograma e como os resultados serão divulgados. 
+
+### Planejamento de testes
+
+**O que é Plano de Teste** <br>
+Documento feito para explicitar algumas atividades do processo de testes. Não tem a execução do teste.
+
+Podem haver vários tipos de testes.
+
+Segue a base de:
+* O que?
+
+* Por que?
+
+* Quando?
+
+* Quem?
+
+* Onde?
+
+* Quando?
+
+**Por que criar um Plano de Teste** <br>
+Porque o plano de teste vai orientar as ações das pessoas envolvidas no teste. Representa um livro de regras que tem que ser seguido.
+
+O plano também pode ajudar as pessoas que estão fora da equipe de testes à entender como os testes serão feitos e como as coisas acontecem.
+
+**Sugestão de Conteúdo de Plano de Teste**
+1. Nome do projeto;
+
+2. Resumo;
+
+3. Pessoas envolvidas;
+
+4. Funcionalidades ou Módulos a serem testados;
+
+5. Local dos testes;
+
+6. Recursos encessários;
+
+7. Critérios usados;
+
+8. Riscos;
+
+9. Cronograma;
+
+10. Como os resultados do teste serão divulgados.

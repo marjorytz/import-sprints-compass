@@ -52,3 +52,35 @@ Quando qualquer erro for identificado, se deve descrever sua *Gravidade*, *Prior
 * Causado por documentação: Documentação mal escrita, requisitos que geram dúvidas, entre outros.
 
 * Causado por massa de dados: Usado para validar e avaliar a aceitabilidade dos limites operacionais.
+
+**Testes Realizados:**
+
+Os testes foram realizados com a API de Simple Book.
+
+Disponível em: [Simple Books API](https://github.com/vdespa/introduction-to-postman-course/blob/main/simple-books-api.md)
+
+![Simple Books](/Sprint_2/assets/dia_3/api_books.jpg)
+
+*Gerar Status da API:*
+
+![Status](/Sprint_2/assets/dia_3/get_status.jpg)
+
+*Listar Livros disponíveis:*
+
+![Listar Livros](/Sprint_2/assets/dia_3/listar_livros.jpg)
+
+*Gerar Token para realizar o pedido de um livro:*
+
+Sem a Token gerada não é possível realizar o pedido de um livro (ERRO 401).
+
+![Gerar Token](/Sprint_2/assets/dia_3/gerar_token.jpg)
+
+*Realizar pedido de um livro:*
+
+**Sem** a Token de autorização gerada:
+
+![Sem a Token](/Sprint_2/assets/dia_3/erro_token.jpg)
+
+**Com** a Token de autorização:
+
+![Com a Token](/Sprint_2/assets/dia_3/compra_livro.jpg)
