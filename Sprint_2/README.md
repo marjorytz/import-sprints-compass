@@ -275,3 +275,51 @@ O plano também pode ajudar as pessoas que estão fora da equipe de testes à en
 9. Cronograma;
 
 10. Como os resultados do teste serão divulgados.
+
+## Dia 5:
+No quinto dia vimos sobre a cobertura de testes em APIs REST, ela é medida por critérios como Path Coverage, que avalia o número de endpoints testados; Operator Coverage, que verifica os métodos HTTP cobertos (GET, POST, etc.); e Parameter Coverage, que analisa os parâmetros de cada método. Outras métricas incluem Parameter Value Coverage (valores de booleanos e enums testados), Content-Type Coverage (formatos suportados como JSON e XML), Operation Flow (fluxos de operações), Response Properties Body Coverage (propriedades da resposta) e Status Code Coverage (status HTTP verificados). Também vimos sobre quais testes são candidatos à automação com base em prioridades do cliente, riscos identificados e tarefas repetitivas.
+
+### Cobertura de testes de APIs
+
+**Como medir a Cobertura de Testes de API Rest**<br>
+A abordagem de Martin Lopes trata especificamente sobre cobrir a interface da API Rest.
+
+Existe uma forma de calcular a cobertura de testes, que se baseia nos critérios de **cobertura de entrada** (Input Coverage) e **cobertura de saída** (Output Coverage).
+
+**Path Coverage (input)**
+
+Verifica a cobertura da suíte de testes de acordo com os endpoints que a API possui. 
+
+**Operator Coverage (input)**
+
+Confere a cobertura de testes de todos os métodos existentes na API REST (GET, POST, PUT, DELETE…).
+
+**Parameter Coverage (input)**
+
+Verifica a cobertura de uma suíte de testes conforme os parâmetros existentes em cada método da API.
+
+**Content-Type Coverage (input e output)**
+
+Se for demonstrado nas opções do content-type de envio application/json e um application/xml, então duas opções do parâmetros de envio deveriam ser cobertas.
+
+**Operation Flow (input)**
+
+Mede um conjunto de testes de acordo com as sequências de operações que é executado.
+
+**Status Code Coverage (Output)**
+
+Verifica quais status codes existentes em cada endpoint estão cobertos pelos testes.
+
+### Testes candidatos à automação
+
+**Como selecionar os testes que são candidatos a automação:**
+
+* Comunicação franca e honesta com o cliente, quais são as necessidades e prioridades do cliente.
+
+* Elaborar lista de prioridades, priorizar testes.
+
+* Identificar os riscos, que determinada parte da aplicação poderia ter riscos de algo dar errado, priorizar esses casos.
+
+* Tarefas repetitivas, testes que são feitos em todas as Sprints, a automação torna essa parte menos trabalhosa.
+
+
