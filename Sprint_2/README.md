@@ -277,7 +277,7 @@ O plano também pode ajudar as pessoas que estão fora da equipe de testes à en
 10. Como os resultados do teste serão divulgados.
 
 ## Dia 5:
-No quinto dia vimos sobre a cobertura de testes em APIs REST, ela é medida por critérios como Path Coverage, que avalia o número de endpoints testados; Operator Coverage, que verifica os métodos HTTP cobertos (GET, POST, etc.); e Parameter Coverage, que analisa os parâmetros de cada método. Outras métricas incluem Parameter Value Coverage (valores de booleanos e enums testados), Content-Type Coverage (formatos suportados como JSON e XML), Operation Flow (fluxos de operações), Response Properties Body Coverage (propriedades da resposta) e Status Code Coverage (status HTTP verificados). Também vimos sobre quais testes são candidatos à automação com base em prioridades do cliente, riscos identificados e tarefas repetitivas.
+No quinto dia vimos sobre a cobertura de testes em APIs REST, ela é medida por critérios como Path Coverage, que avalia o número de endpoints testados; Operator Coverage, que verifica os métodos HTTP cobertos (GET, POST, etc.); e Parameter Coverage, que analisa os parâmetros de cada método. Outras métricas incluem Parameter Value Coverage (valores de booleanos e enums testados), Content-Type Coverage (formatos suportados como JSON e XML), Operation Flow (fluxos de operações), Response Properties Body Coverage (propriedades da resposta) e Status Code Coverage (status HTTP verificados). Também vimos sobre quais testes são candidatos à automação com base em prioridades do cliente, riscos identificados e tarefas repetitivas. Por fim vimos o curso da Udemy *Aprenda Postman em 1 Hora - Iniciante*, que ensina a como usar o Postman, seus principais parâmetros, de uma forma simplificada para iniciantes.
 
 ### Cobertura de testes de APIs
 
@@ -321,5 +321,80 @@ Verifica quais status codes existentes em cada endpoint estão cobertos pelos te
 * Identificar os riscos, que determinada parte da aplicação poderia ter riscos de algo dar errado, priorizar esses casos.
 
 * Tarefas repetitivas, testes que são feitos em todas as Sprints, a automação torna essa parte menos trabalhosa.
+
+## Dia 6:
+No sexto dia vimos sobre atividades de análise de testes, que falou basicamente sobre a responsabilidade de um QA (Quality Assurance), que é garantir a qualidade do processo de desenvolvimento de software, analisando de forma ampla as etapas do projeto. Também vimos sobre a priorização de testes, o objetivo é definir quais os fluxos prioritários do sistema, foram dados exemplos como: E-commerce da Natura, seus fluxos essenciais envolvem cadastro, login, adição ao carrinho, entre outros fluxos que envolvem o processo de realização de compras. Por fim uma atividade foi realizada para fixar nossos conhecimentos sobre fluxos de testes.
+
+### Introdução às atividades de análise de teste
+
+**Como ser um Analista QA de Sucesso! - Vídeo**
+
+*QA = Quality Assurance*<br>
+Ele é responsável por garantir o a qualidade do processo de desenvolvimento do software.
+
+Esse profissional precisa de:
+
+* Domínio de Arquitetura do Projeto;
+
+* Planejar a estratégia de testes;
+
+* Executar testes funcionais;
+
+* Analise de prós e contras dos planos de testes;
+
+* Analise e revisão de códigos;
+
+* Catalogar, periciar e documentar evidências;
+
+* Configurar e criar processor;
+
+* Conhecimentos técnicos da infra estrutura;
+
+* Analise e documentação, questões e feedbacks.
+
+*QC = Quality Control*<br>
+Esses analista controla a qualidade do software. Identifica defeitos e pode corrigi-los.
+
+Para se tornar um Analista de sucesso é necessário conhecimentos sobre:
+
+* *Test Driven Development (TDD);*
+
+* *Behavior Driven Development (BDD);*
+
+* *Domain Driven Development (DDD);*
+
+Saber validar testes exploratórios e de regressão vão fazer parte da vida do analista.
+
+Não esqueça:
+
+* QA = Analisa o processo.
+
+* Tester = Analisa o produto.
+
+### Priorização em diferentes aplicações
+
+Priorizações de testes em diferentes aplicações, como cada fluxo de teste funciona, quais as tarefas mais importantes a serem feitas para serem priorizadas.
+
+**Parte 1:**
+
+**Sistema de E-Commerce de Vendas - Natura.**
+
+*Qual é o principal objetivo da minha aplicação?*
+
+Ao responder essa pergunta podemos determinar quais serão os fluxos prioritários de testes daquela aplicação.
+
+*Por que determinar os fluxos prioritários?*
+
+Os fluxos prioriários nunca poderão deixar de serem executados.
+
+Por exemplo:
+
+*Qual é o principal objetivo de um E-commerce de varejo?*
+
+Realizar vendas, permitir a realização de compras.
+
+A partir disso podemos determinar os fluxos prioritários:
+
+*O fluxo que eu estou abordando bloqueia ou dificulta muito a realização do objetivo principal daquela aplicação?*
 
 
