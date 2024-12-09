@@ -375,26 +375,23 @@ Não esqueça:
 
 Priorizações de testes em diferentes aplicações, como cada fluxo de teste funciona, quais as tarefas mais importantes a serem feitas para serem priorizadas.
 
-**Parte 1:**
+* *Qual é o principal objetivo da minha aplicação?*
 
-**Sistema de E-Commerce de Vendas - Natura.**
+* *Por que determinar os fluxos prioritários?*
 
-*Qual é o principal objetivo da minha aplicação?*
+* *Qual é o principal objetivo de um E-commerce de varejo?*
 
-Ao responder essa pergunta podemos determinar quais serão os fluxos prioritários de testes daquela aplicação.
+* *O fluxo que eu estou abordando bloqueia ou dificulta muito a realização do objetivo principal daquela aplicação?*
 
-*Por que determinar os fluxos prioritários?*
+## Dia 7:
+No sétimo dia vimos sobre a Análise HTTP e API REST, onde foi falado basicamente sobre a API Usuários disponibilizada, explicando suas principais funcionalidades, também vimos sobre a criação de mapas mentais utilizando a plataforma XMind, a cooleração de ideias, quais os melhores tópicos para se utilizar no seu Mapa mental, vimos um cuso na Udemy aprofundando esses assuntos, também foi passada uma atividade que está mais detalhada no [readme.md](/Sprint_2/dia_7/readme.md) do sétimo dia da Sprint 2.
 
-Os fluxos prioriários nunca poderão deixar de serem executados.
+### Análise HTTP e API REST
 
-Por exemplo:
+Explicações sobre a API Usuários disponibilizada para manipulação no postman, o que cada requisição executa.
 
-*Qual é o principal objetivo de um E-commerce de varejo?*
+### Mapa metal
 
-Realizar vendas, permitir a realização de compras.
-
-A partir disso podemos determinar os fluxos prioritários:
-
-*O fluxo que eu estou abordando bloqueia ou dificulta muito a realização do objetivo principal daquela aplicação?*
+Diagramas estruturados e simplificados de um determinado conceito ou ideia, formas gráficas para uma apresentação mais resumida.
 
 
