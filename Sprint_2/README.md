@@ -394,4 +394,6 @@ Explicações sobre a API Usuários disponibilizada para manipulação no postma
 
 Diagramas estruturados e simplificados de um determinado conceito ou ideia, formas gráficas para uma apresentação mais resumida.
 
+## Dia 8:
 
+### Introdução ao Postman
