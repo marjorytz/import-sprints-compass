@@ -394,6 +394,15 @@ Explicações sobre a API Usuários disponibilizada para manipulação no postma
 
 Diagramas estruturados e simplificados de um determinado conceito ou ideia, formas gráficas para uma apresentação mais resumida.
 
+**1. Mapa Mental:**
+
+![Mapa mental 1](/Sprint_2/assets/dia_7/mapa_mental_pt1.jpeg)
+
+
+**2. Mapa Mental:**
+
+![Mapa mental 2](/Sprint_2/assets/dia_7/mapa_mental_pt2.jpeg)
+
 ## Dia 8:
 
 ### Introdução ao Postman
