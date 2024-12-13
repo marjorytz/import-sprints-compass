@@ -141,10 +141,12 @@ Tentativa de cadastro com:
 *Cenários Positivos:*
 * Listar todos os usuários cadastrados.
 
-* Filtrar usuários por nome ou e-mail.
+* Filtrar usuários por ID válida.
 
 *Cenários Negativos:*
 * Tentativa de listar com parâmetros inválidos.
+
+* Tentativa de listar usuário com ID inválida.
 
 **Atualização de Usuário (PUT):**
 

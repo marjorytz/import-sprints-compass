@@ -34,7 +34,7 @@ O repositório está organizado em pastas, uma para cada sprint. Segue o detalha
 
 * Principais Tópicos: Swagger, Postman, criação de cenários e mapeamento de testes.
 
-* Entrega: Template de bug report, planejamento de testes e mapa mental.
+* Entrega: Planejamento de testes, mapas mentais, requests no Postman.
 
 ## Tecnologias e Ferramentas Utilizadas
 * Versionamento: Git, GitLab.
