@@ -1,4 +1,5 @@
 ## Dia 3
+No terceiro dia vimos sobre as definições de DoR, DoD, Acceptance Criteria e User Story, como cada um funciona no projeto, como devemos usa-los de maneira satisfatória.
 
 ### DoR, DoD & Acceptance Criteria
 

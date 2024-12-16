@@ -10,7 +10,7 @@ Receber lembretes sobre lançamentos de artistas favoritos
 *Quero* configurar lembretes para lançamentos de novos álbuns ou músicas de artistas favoritos, <br>
 *Para* que eu seja notificado e nunca perca os novos conteúdos. 
 
-**Definition of Ready (DoR)**
+#### Definition of Ready (DoR)
 
 A tarefa será considerada pronta para desenvolvimento quando:
 
@@ -22,7 +22,7 @@ A tarefa será considerada pronta para desenvolvimento quando:
 
 * Os requisitos de autenticação do usuário forem definidos.
 
-**Definition of Done (DoD)**
+#### Definition of Done (DoD)
 
 A funcionalidade será considerada completa quando:
 
@@ -36,7 +36,7 @@ A funcionalidade será considerada completa quando:
 
 * A documentação da API for atualizada com exemplos de uso.
 
-**Acceptance Criteria**
+#### Acceptance Criteria
 
 1. Um endpoint /users/{user_id}/reminders deve permitir requisições POST para configurar lembretes para um ou mais artistas favoritos.
 
