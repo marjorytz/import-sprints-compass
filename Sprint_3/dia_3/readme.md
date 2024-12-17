@@ -65,3 +65,6 @@ Seis principais características a serem consideradas na criação, definição 
 
 * Cada consulta agendada deve mostrar o nome e o convênio do paciente.
 
+#### Atividade Realizada
+
+[Atividade dia 3](/Sprint_3/dia_3/atividade.md)
