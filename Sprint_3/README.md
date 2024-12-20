@@ -8,173 +8,167 @@ O challenge será dividido em duas partes:
 
 ---
 
-# Planejamento de Testes - ServeRest
+# Planejamento de Testes - API ServeRest
 
-## **Objetivo**
-Planejar e implementar testes para as rotas da API [ServeRest](https://compassuol.serverest.dev/), garantindo a validação completa de suas funcionalidades e a confiabilidade das rotas:
-- `/usuarios`
-- `/login`
-- `/produtos`
-
-Este documento inclui a análise detalhada da API, cenários de teste planejados, exemplos de payloads, e o planejamento inicial para a automação dos testes.
+## **1. Objetivo**
+Garantir a validação completa das funcionalidades das rotas `/usuarios`, `/login` e `/produtos` da API ServeRest, cobrindo cenários críticos e fluxos de negócio, bem como assegurar a conformidade com os critérios de aceitação definidos.
 
 ---
 
-## **1. Análise da API**
+## **2. Escopo**
 
-### **1.1. /usuarios**
-- **Descrição:** Gerenciamento de usuários, incluindo cadastro, listagem, atualização e exclusão.  
+Os testes abrangem as seguintes rotas e funcionalidades:
+* Rota `/usuarios`: Cadastro, listagem, atualização e exclusão de usuários.
 
-- **Métodos Disponíveis:**  
-  - **POST:** Cadastrar um novo usuário. 
+* Rota `/login`: Autenticação com geração e validação de token.
 
-  - **GET:** Listar todos os usuários cadastrados.  
-  - **PUT:** Atualizar informações de um usuário existente.  
-  - **DELETE:** Excluir um usuário existente.  
-
-- **Campos obrigatórios:**  
-  - `nome`: String.  
-
-  - `email`: String (deve ser válido e único).  
-  - `password`: String (mínimo 5 caracteres, máximo 10).  
-  - `administrador`: Boolean.  
-
-- **Restrições/Validações:**  
-  - Não é permitido cadastrar usuários com e-mails duplicados ou inválidos.  
-
-  - Apenas usuários existentes podem ser excluídos ou atualizados.  
-  - E-mails de provedores `gmail` e `hotmail` não são permitidos.  
-
-- **Exemplo de Payload:**  
-```json
-  {
-    "nome": "Fulano da Silva",
-    "email": "fulano@example.com",
-    "password": "senha123",
-    "administrador": true
-  }
-```
-
-- **Status Codes Esperados:**
-    - 201: Usuário criado com sucesso.
-
-    - 400: Erro de validação (e-mail duplicado, formato inválido).
+* Rota `/produtos`: Cadastro, listagem, atualização e exclusão de produtos.
 
 ---
 
-### **1.2. /login**
-- **Descrição:** Autenticação de usuários com geração de token Bearer.
+## **3. Estratégia de Testes**
 
-- **Métodos Disponíveis:**  
-  - **POST:** Realizar login com credenciais válidas. 
+### **Tipos de Testes:**
+* **Testes Funcionais:** Validação de regras de negócio e critérios de aceitação.
 
-- **Campos obrigatórios:**  
-  - `email`: String (deve ser válido).  
+* **Testes de API:** Validação dos endpoints com ferramentas como Postman ou Newman.
+* **Testes Automatizados:** Implementação de scripts automatizados para cenários críticos e repetitivos.
+* **Testes Exploratórios:** Identificação de comportamentos não documentados ou erros de borda.
 
-  - `password`: String.
+### **Ferramentas Utilizadas:**
+* Postman para execução manual.
 
-- **Restrições/Validações:**  
-  - Usuários não cadastrados ou com senha inválida não poderão autenticar.
-
-  - A resposta para falhas deve incluir o status code `401`.
-  - O token gerado deve ter validade de 10 minutos.
-
-- **Exemplo de Payload:**  
-```json
-{
-  "email": "fulano@example.com",
-  "password": "senha123"
-}
-```
-- **Status Codes Esperados:**
-    - 201: Login bem-sucedido, com retorno do token.
-
-    - 401: Erro de autenticação (credenciais inválidas).
+* Documentação do ServeRest para análise dos endpoints.
 
 ---
 
-### **1.3. /produtos**
-- **Descrição:** Gerenciamento de produtos no marketplace, incluindo cadastro, listagem, atualização e exclusão.
+## **4. Cenários Macro**
 
-- **Métodos Disponíveis:**  
-  - **POST:** Cadastrar um novo produto.
+Os cenários abaixo representam os fluxos principais de testes, organizados por funcionalidade:
 
-  - **GET:** Listar todos os produtos cadastrados.  
-  - **PUT:** Atualizar informações de um produto existente.  
-  - **DELETE:** Excluir um produto existente.  
+### **4.1. Cadastro e Autenticação de Usuário**
+* Cadastro de um novo usuário válido.
 
-- **Campos obrigatórios:**  
-  - `nome`: String (único).  
+* Listagem e validação de usuários cadastrados.
 
-  - `preco`: Number.  
-  - `descricao`: String.
-  - `quantidade`: Number.  
+* Login com credenciais válidas.
 
-- **Restrições/Validações:**  
-  - Apenas usuários autenticados podem acessar essa rota. 
+* Login com credenciais inválidas (e-mail ou senha incorretos).
 
-  - Produtos com nomes duplicados não podem ser cadastrados. 
-  - Produtos associados a carrinhos não podem ser excluídos.
+* Validação de token Bearer gerado após login.
 
-- **Exemplo de Payload:**  
-```json
-{
-  "nome": "Produto X",
-  "preco": 99.90,
-  "descricao": "Descrição do Produto X",
-  "quantidade": 10
-}
-```
-- **Status Codes Esperados:**
-    - 201: Produto criado com sucesso.
-    
-    - 400: Erro de validação (nome duplicado).
-    - 401: Acesso não autorizado (falta de token).
-    - 403: Rota exclusiva para administradores (administrador = true).
+### **4.2. Gestão de Usuários**
+* Atualização de um usuário existente.
+
+* Exclusão de usuários cadastrados.
+
+* Validação de restrições, como:
+  * E-mails duplicados.
+
+  * Campos obrigatórios ausentes.
+
+  * Senhas fora do padrão.
+
+### **4.3. Acesso Não Autenticado**
+* Tentativa de acessar qualquer rota protegida sem autenticação.
+
+* Validação de retorno de status 401 para rotas protegidas.
+
+### **4.4. Cadastro e Gerenciamento de Produtos**
+* Cadastro de um produto com dados válidos.
+
+* Listagem de produtos cadastrados.
+
+* Atualização e exclusão de produtos existentes.
+
+* Validação de restrições, como:
+  * Nome duplicado.
+
+  * Exclusão de produtos vinculados a carrinhos.
+
+### **4.5. Validação de Token**
+* Uso de token válido para acessar rotas protegidas.
+
+* Validação de expiração do token após 10 minutos.
+
+* Tentativa de acesso com token expirado.
 
 ---
 
-## **2. Mapa Mental da Análise**
+## **5. Priorização dos Cenários**
+Os testes foram priorizados com base em criticidade e impacto no sistema:
 
-**Descrição**
-O mapa mental foi criado para ilustrar as relações entre as rotas da API, suas dependências e cenários principais a serem testados.
+| Prioridade | Cenário                                                                      |
+|------------|------------------------------------------------------------------------------|
+| Alta       | Cadastro e autenticação de usuários; Acesso não autenticado                  |
+| Alta       | Cadastro e gerenciamento de produtos; Validação de token                     |
+| Média      | Atualização e exclusão de recursos; Restrições de cadastro                   |
+| Baixa      | Casos de borda e validações adicionais (e-mails inválidos, campos faltantes) |
 
 ---
 
-## **3. Planejamento Inicial para Automação**
+## **6. Testes Candidatos à Automação**
+Os seguintes testes serão automatizados inicialmente:
 
-### **3.1. Etratégia de Automação**
-- **Ferramentas:**
-    - Postman para validação manual e exploratória inicial.
+### **6.1 Rota `/usuarios`**
+* Cadastro de usuário válido.
 
-    - Cypress para testes automatizados de integração e interface de API.
+* Cadastro de usuário com e-mail duplicado.
 
-- **Prioridades:**
-    - Garantir a cobertura de cenários críticos (ex.: autenticação e cadastro de usuários/produtos).
+* Atualização e exclusão de usuários existentes.
 
-    - Focar em validações específicas para regras de negócios.
+* Listagem de usuários cadastrados.
 
-### **3.2. Cenários Planejados**
+### **6.2 Rota `/login`**
+* Login com credenciais válidas.
 
-**/usuarios**
-1. Cadastro de usuário válido.
+* Login com e-mail não cadastrado.
 
-2. Tentativa de cadastro com e-mail duplicado.
-3. Atualização de usuário inexistente (deve criar novo).
-4. Exclusão de usuário existente.
+* Login com senha inválida.
 
-**/login**
-1. Login com credenciais válidas.
+* Validação de token expirado.
 
-2. Login com e-mail inválido.
-3. Login com senha inválida.
-4. Expiração do token após 10 minutos.
+### **6.3 Rota `/produtos`**
+* Cadastro de produto válido.
 
-**/produtos**
-1. Cadastro de produto com autenticação válida.
+* Cadastro de produto com nome duplicado.
 
-2. Cadastro de produto com nome duplicado.
-3. Listagem de produtos cadastrados.
-4. Exclusão de produto associado a carrinhos (erro esperado).
+* Listagem de produtos.
 
-### **3.3. Evidências**
+* Exclusão de produtos vinculados a carrinhos.
+
+---
+
+## **7. Critérios de Aceitação**
+Para cada funcionalidade, os seguintes critérios devem ser atendidos:
+* Conformidade com a documentação (ServeRest).
+
+* Cobertura mínima dos cenários principais.
+
+* Evidências de execução dos testes, incluindo logs e capturas de tela.
+
+* Relatórios de automação documentando os resultados.
+
+---
+
+## **8. Mapa Mental**
+Mapa mental auxiliar a análise e priorização de testes.
+
+[Mapa Mental]()
+
+---
+
+## **9. Cronograma**
+
+| Atividade                              | Responsável        | Prazo                |
+|----------------------------------------|--------------------|----------------------|
+| Análise e priorização dos cenários     | Marjory Ane Toazza | Dia 1 da Sprint      |
+| Implementação dos testes automatizados | Marjory Ane Toazza | Dia 3 a Dia 8        |
+| Revisão e execução dos testes          | Marjory Ane Toazza | Dia 9 a Dia 10       |
+| Ajustes finais e documentação          | Marjory Ane Toazza | Último dia da Sprint |
+
+---
+
+## **10. Evidências**
+Todos os testes dos Critérios de Automação passaram em todas as validações, sem nenhum bug, foram encontrados algumas problemas e melhorias buscando a fundo na API, são os seguintes cenários:
+
