@@ -50,7 +50,7 @@ Os bugs podem ocorrer devido a vários motivos e devemos localizar a causa raiz.
 
 #### Processo de Gestão de Defeitos
 
-[Erro, Defeito e Falha](/Sprint_3/assets/dia_4/erro_defeito_falha.jpg)
+![Erro, Defeito e Falha](/Sprint_3/assets/dia_4/erro_defeito_falha.jpg)
 
 * **Erro (engano):** ação humana que produz resultados incorretos, como por exemplo, a implementação errada de um algoritmo;
 

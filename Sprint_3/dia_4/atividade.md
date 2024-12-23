@@ -58,7 +58,7 @@ A API retorna **status 201 Created**, permitindo o cadastro de e-mails com domí
 
 #### Evidências:
 
-[Bug Email](/Sprint_3/assets/dia_4/bug_email.jpg)
+![Bug Email](/Sprint_3/assets/dia_4/bug_email.jpg)
 
 ### Priorização do Bug
 
