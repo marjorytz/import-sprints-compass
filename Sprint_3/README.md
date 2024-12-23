@@ -31,8 +31,10 @@ Os testes abrangem as seguintes rotas e funcionalidades:
 ### **Tipos de Testes:**
 * **Testes Funcionais:** Validação de regras de negócio e critérios de aceitação.
 
-* **Testes de API:** Validação dos endpoints com ferramentas como Postman ou Newman.
+* **Testes de API:** Validação dos endpoints com ferramentas como Postman.
+
 * **Testes Automatizados:** Implementação de scripts automatizados para cenários críticos e repetitivos.
+
 * **Testes Exploratórios:** Identificação de comportamentos não documentados ou erros de borda.
 
 ### **Ferramentas Utilizadas:**
@@ -152,9 +154,15 @@ Para cada funcionalidade, os seguintes critérios devem ser atendidos:
 ---
 
 ## **8. Mapa Mental**
-Mapa mental auxiliar a análise e priorização de testes.
+Mapas mentais auxiliares à análise e priorização de testes.
 
-[Mapa Mental]()
+Mapa mental com as rotas `/login`, `/usuarios` e `/produtos` suas entradas e saídas e a Estratégia de Testes.
+
+[Mapa Mental 1](/Sprint_3/assets/evidencias/API_ServeRest.jpeg)
+
+Mapa mental com os Testes Candidatos à Automação, Critérios de Aceitação e Cenários Macro:
+
+[Mapa mental 2](/Sprint_3/assets/evidencias/API_ServeRest_2.jpeg)
 
 ---
 
