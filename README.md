@@ -1,19 +1,31 @@
 # README - Programa de QA - Ciclo de 8 Sprints
 
 ## Introdução
+Me chamo Marjory Ane Toazza, estou cursando Bacharelado em Ciência da Computação no IFSul - Passo Fundo, tenho 20 anos, sou de Ipiranga do Sul, concluí o Ensino Médio no IFRS - Campus Sertão como Técnica em Manutenção e Suporte em Informática integrado ao Ensino Médio. Estou participando de um programa de bolsas da Compass UOL, sobre Qualidade de Software (QA).
+
 Este repositório contém os materiais, códigos, estudos e relatórios desenvolvidos durante as 8 sprints do programa de formação em Qualidade de Software (QA). Cada sprint aborda diferentes tópicos essenciais para o desenvolvimento de habilidades em QA, com foco em planejamento, execução e análise de testes.
 
 ## Estrutura do Repositório
 O repositório está organizado em pastas, uma para cada sprint. Segue o detalhamento da estrutura:
 
-## Objetivos Gerais
+```
+📂 Sprints_Compass
+    📂 Sprint1
+    ├── assets
+    ├── Dias
+    ├── README.md
+    📂 Sprint2
+    ├── assets
+    ├── Dias
+    ├── README.md
+├── README.md
+```
 
 ## Resumo das Sprints
-
-### Sprint 1 - Fundamentos de QA
+### Sprint 1 - Processos Ágeis e Fundamentos de Teste
 * Objetivo: Introdução à qualidade de software, comunicação em projetos e boas práticas no versionamento.
 
-* Principais Tópicos: Matriz de Eisenhower, User Stories, Fundamentos de Teste.
+* Principais Tópicos: Matriz de Eisenhower, Fundamentos de Teste, SQL, NoSQL.
 
 * Entrega: Criação de um README básico e exercícios introdutórios.
 
@@ -22,10 +34,16 @@ O repositório está organizado em pastas, uma para cada sprint. Segue o detalha
 
 * Principais Tópicos: Swagger, Postman, criação de cenários e mapeamento de testes.
 
-* Entrega: Template de bug report, planejamento de testes e mapa mental.
+* Entrega: Planejamento de testes, mapas mentais, requests no Postman.
 
 ## Tecnologias e Ferramentas Utilizadas
 * Versionamento: Git, GitLab.
+
+* Banco de dados: PostgreSQL, MongoDB.
+
+* Testes de API: Postman, Swagger.
+
+* Colaboração: Mapas mentais, User Stories.
 
 ## Como Contribuir
 Clone o repositório:
@@ -44,7 +62,10 @@ git push origin nome_da_branch
 ```
 
 # Autores
-**Nome:** Marjory Ane Toazza <br>
-**Curso:** Ciência da Computação <br>
-**Instituição:** IFSul - Campus Passo Fundo <br>
+**Nome:** Marjory Ane Toazza
+
+**Curso:** Ciência da Computação 
+
+**Instituição:** IFSul - Campus Passo Fundo 
+
 **Contato:** [Linkedin](linkedin.com/in/marjory-ane-toazza-1b0b0425b)
