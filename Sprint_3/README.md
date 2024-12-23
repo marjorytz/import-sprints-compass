@@ -158,11 +158,11 @@ Mapas mentais auxiliares à análise e priorização de testes.
 
 Mapa mental com as rotas `/login`, `/usuarios` e `/produtos` suas entradas e saídas e a Estratégia de Testes.
 
-[Mapa Mental 1](/Sprint_3/assets/evidencias/API_ServeRest.jpeg)
+![Mapa Mental 1](/Sprint_3/assets/evidencias/API_ServeRest.jpeg)
 
 Mapa mental com os Testes Candidatos à Automação, Critérios de Aceitação e Cenários Macro:
 
-[Mapa mental 2](/Sprint_3/assets/evidencias/API_ServeRest_2.jpeg)
+![Mapa mental 2](/Sprint_3/assets/evidencias/API_ServeRest_2.jpeg)
 
 ---
 
