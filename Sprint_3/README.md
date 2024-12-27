@@ -183,7 +183,7 @@ Mapa mental com os Testes Candidatos à Automação, Critérios de Aceitação e
 ---
 
 ## **10. Evidências**
-Todos os testes dos Critérios de Automação passaram em todas as validações, sem nenhum bug, foram encontrados alguns bugs e melhorias buscando a fundo na API.
+Todos os testes dos Critérios de Aceitação passaram em todas as validações, sem nenhum bug, foram encontrados alguns bugs e melhorias buscando a fundo na API.
 
 ---
 
@@ -271,7 +271,7 @@ Na API ServeRest é possível cadastrar imagens, porém sem nenhuma validação 
 
 ![Cadastro do Produto](/Sprint_3/assets/evidencias/bugs_melhorias/retorno_produto.jpg)
 
-### **Preço sem validações de tipo String**
+#### **Preço sem validações de tipo String**
 
 Ao cadastrar um produto o preço não tem nenhum tipo de validação se o valor for cadastrado como uma String, o banco de dados consegue reconhecer como um número, porém seria melhor exibir algum tipo de aviso para que isso não ocorra.
 
@@ -291,30 +291,30 @@ Ao cadastrar um produto o preço não tem nenhum tipo de validação se o valor 
 
 ## **11. Gráficos e Bug Report**
 
-**Gráfico da Sprint 2 e 3 no JIRA**
+### **Gráfico da Sprint 2 e 3 no JIRA**
 
 ![Gráfico Sprints](/Sprint_3/assets/evidencias/grafico_sprints.jpg)
 
 ---
 
-**Testes realizados**
+### **Testes realizados**
 
 ![Testes realizados](/Sprint_3/assets/evidencias/testes_feitos.jpg)
 
-**Gráfico dos Testes realizados**
+### **Gráfico dos Testes realizados**
 
 ![Gráfico dos Testes](/Sprint_3/assets/evidencias/grafico_bugs.jpg)
 
 ---
 
-**Report de Bug**
+### **Report de Bug**
 
 ![Bug Report 1](/Sprint_3/assets/evidencias/bug_report/bug_report_1.jpg)
 ![Bug Report 2](/Sprint_3/assets/evidencias/bug_report/bug_report_2.jpg)
 ![Bug Report 3](/Sprint_3/assets/evidencias/bug_report/bug_report_3.jpg)
 ![Bug Report 4](/Sprint_3/assets/evidencias/bug_report/bug_report_4.jpg)
 
-**Report de Bug na Extensão QAlity**
+### **Report de Bug na Extensão QAlity**
 
 ![Bug Report Extensão](/Sprint_3/assets/evidencias/bug_report/bug_extensao.jpg)
 
