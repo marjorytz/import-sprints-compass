@@ -160,9 +160,13 @@ Mapa mental com as rotas `/login`, `/usuarios` e `/produtos` suas entradas e sa�
 
 ![Mapa Mental 1](/Sprint_3/assets/evidencias/API_ServeRest.jpeg)
 
+[Link do Mapa](https://xmind.ai/d2XLlRSF)
+
 Mapa mental com os Testes Candidatos à Automação, Critérios de Aceitação e Cenários Macro:
 
 ![Mapa mental 2](/Sprint_3/assets/evidencias/API_ServeRest_2.jpeg)
+
+[Link do Mapa](https://xmind.ai/ZdFpckcD)
 
 ---
 
@@ -170,16 +174,18 @@ Mapa mental com os Testes Candidatos à Automação, Critérios de Aceitação e
 
 ### **Conteúdos da Sprint**
 
-![Kanban de conteúdos]()
+![Kanban de conteúdos](/Sprint_3/assets/evidencias/kanban_organizacao_sprint.jpg)
 
 ### **Testes do projeto feito no JIRA**
 
-![Kanban dos testes]()
+![Kanban dos testes](/Sprint_3/assets/evidencias/kanban_organizacao_testes.jpg)
 
 ---
 
 ## **10. Evidências**
-Todos os testes dos Critérios de Automação passaram em todas as validações, sem nenhum bug, foram encontrados algumas problemas e melhorias buscando a fundo na API.
+Todos os testes dos Critérios de Automação passaram em todas as validações, sem nenhum bug, foram encontrados alguns bugs e melhorias buscando a fundo na API.
+
+---
 
 ### **Testes de Login**
 
@@ -206,6 +212,8 @@ Teste Funcional
 Passou no Teste
 
 ![Usuários com senha correta](/Sprint_3/assets/evidencias/login/usuario_valido.jpg)
+
+---
 
 ### **Testes de Produto**
 
@@ -249,6 +257,8 @@ Passou no Teste
 
 ![Novo produto criado](/Sprint_3/assets/evidencias/produtos/id_invalida_mesmo_nome.jpg)
 
+---
+
 ### **Testes que geraram Bugs**
 
 #### **Cadastro de Imagens**
@@ -267,6 +277,8 @@ Ao cadastrar um produto o preço não tem nenhum tipo de validação se o valor 
 
 ![Preço como String](/Sprint_3/assets/evidencias/bugs_melhorias/bug_preco_string.jpg)
 
+---
+
 ### **Melhorias sugeridas**
 
 * No cadastro de preço de um produto, apenas é permitido o cadastro como inteiro, seria melhor se o preço fosse um número float para valores em moeda.
@@ -275,13 +287,35 @@ Ao cadastrar um produto o preço não tem nenhum tipo de validação se o valor 
 
 ![Preço como inteiro](/Sprint_3/assets/evidencias/bugs_melhorias/melhoria_preco_inteiro.jpg)
 
+---
 
-## **11. Gráficos**
+## **11. Gráficos e Bug Report**
 
-**Gráfico da Sprint 3**
+**Gráfico da Sprint 2 e 3 no JIRA**
 
-![Gráfico Sprint 3]()
+![Gráfico Sprints](/Sprint_3/assets/evidencias/grafico_sprints.jpg)
+
+---
+
+**Testes realizados**
+
+![Testes realizados](/Sprint_3/assets/evidencias/testes_feitos.jpg)
 
 **Gráfico dos Testes realizados**
 
-![Gráfico dos Testes]()
+![Gráfico dos Testes](/Sprint_3/assets/evidencias/grafico_bugs.jpg)
+
+---
+
+**Report de Bug**
+
+![Bug Report 1](/Sprint_3/assets/evidencias/bug_report/bug_report_1.jpg)
+![Bug Report 2](/Sprint_3/assets/evidencias/bug_report/bug_report_2.jpg)
+![Bug Report 3](/Sprint_3/assets/evidencias/bug_report/bug_report_3.jpg)
+![Bug Report 4](/Sprint_3/assets/evidencias/bug_report/bug_report_4.jpg)
+
+**Report de Bug na Extensão QAlity**
+
+![Bug Report Extensão](/Sprint_3/assets/evidencias/bug_report/bug_extensao.jpg)
+
+---
