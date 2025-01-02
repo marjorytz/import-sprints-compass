@@ -1,0 +1,97 @@
+## Dia 1-2
+
+### Curso: Testes Exploratórios - Udemy
+
+#### **Seção 1: Introdução**
+
+**Automatizado Vs Manual**
+
+*Testes manuais* são mais lentos de serem executados, levam mais esforço e tempo para realizar todos os testes. Já os *Testes automatizados* tem uma grande vantagem em cima dos testes manuais, tendo mais esforço para serem realizados no início, porém ao decorrer do tempo eles começam a se padronizar e consumir menos que os manuais.
+
+*Testes manuais* são bons para os primeiros testes a serem feitos dentro de uma API, por exemplo, mas durante a execução de novos testes acabam ficando mais demorados para serem feitos, já que a cada nova iteração seria preciso repassar em todas já feitas, nos *testes automatizados* o primeiro teste leva muito esforço, mas para os demais não, já que os anteriores serão testados automaticamente. 
+
+*"Se os testes forem julgados pela quantidade de vezes que serão realizados, automação ganhará sempre. Se o julgamento for baseado na qualidade dos testes executados, os manuais levam alguma vantagem"*
+
+**Roteiros Vs Exploratórios**
+
+Testes de *Script* (Roteiros) são testes que seguem uma rota pré definida de execução, um exemplo real é o GPS que você apenas segue o roteiro que ele te dá, já os *Testes exploratórios*, significam realmente o que o nome diz, são explorações que você faz dentro de um código, uma API, algo do tipo, ao mesmo tempo que você clica em todas as funcionalidades, você já está ao mesmo tempo testando elas.
+
+| Roteiros                                                                              | Exploratórios                                    |
+|---------------------------------------------------------------------------------------|--------------------------------------------------|
+| Executado seguindo um roteiro                                                         | Executado de acordo com o propósito definido     |
+| Os passos são bem definidos                                                           | Apenas um direcionamento inicial                 |
+| A fase de planejamento se dá na criação dos roteiros, não durante a execução do teste | O planejamento se dá durante a execução do teste |
+| Leva o tempo necessário para executar todos os passos                                 | Possui um limite de tempo pré-determinado        |
+| Previne erros                                                                         | Encontra erros                                   |
+| Pode ser automatizado                                                                 | Não pode ser automatizado (ainda)                |
+| Como resultado final, temos *"Sucesso"* ou *"Falha"*                                  | Como resultado, temos: *"Sucesso"* ou *"Falha"*, dúvidas e observações realizadas, mais entendimento e ideias para outras execuções                                                                 |
+
+**Automação é nossa amiga**
+
+Execuções automatizadas e manuais andam juntas, uma pode ajudar a outra em diferentes aspectos. A automação é usada para tarefas repetitivas e que custam muito tempo se forem feitas manualmente, pode-se usar uma automação para chegar em um certo local, para depois realizar testes manuais.
+
+Feito um teste exploratório -> Achou algo que pode ser otimizado -> Cria uma automação para esse ponto -> Garantia que não terá mais problemas nesse ponto
+
+*"Use automação para as atividades que o computador é bom (Tarefas repetitívas) e use humanos para o que nós somos bons (ver, pensar e lidar com o inesperado)"*
+
+**Gerenciamento de massa de dados**
+
+O que é um teste?
+
+Basicamente:<br>
+Entrada + Ação = Resultado
+
+A *Entrada* e a *Ação* dependem do **Ambiente**, nem sempre a mesma entrada e a mesma ação darão o mesmo resultado, dependem de como a aplicação está.
+
+Esse resultado é dividido em duas partes:
+* **Resultado Esperado:** o que se espera desse teste que vai ser feito.
+
+* **Resultado Obtido:** o que realmente foi retornado do teste.
+
+**Quando parar?**
+
+**1. Deadlines:** quando o prazo acabar, o que foi feito está feito.
+
+**2. Fim dos Recursos:** esgotamento dos recursos disponíveis.
+
+**3. Cobertura de testes atingir a meta:** meta de testes que foi estabelecida é batida.
+
+**4. Taxa de erros reduzir até um determinado patamar:** erros começam a diminuir, assim sendo possível fazer a entraga para o cliente.
+
+**5. Alpha / Beta / RC:** testes são feitos em etapas.
+
+Existem 3 pilares no desenvolvimento: Tempo, Qualidade e Dinheiro.
+
+Os projetos normalmente precisam sacrificar um desses pilares, quase impossível ter os 3 juntos.
+
+Se você escolher uma aplicação barata e boa você estará sacrificando o tempo de desenvolvimento, será lento.
+
+Se for escolhido uma aplicação barata e rápida, a qualidade será comprometida.
+
+Por fim, se a aplicação for rápida e boa, ela provavelmente será cara.
+
+***Foque na qualidade***
+
+**Planejamento de testes**
+
+* Planeje antecipadamente
+    * Caso de teste
+    * O que, como, por que?
+
+* Crie sessões com tempo pré-determinado
+
+* Evite distrações
+
+**Como** um usuário / perfil / papel <br>
+**Eu quero** fazer uma determinada ação <br>
+**Para** atingir algum objetivo qualquer
+
+**Explorar** uma funcionalidade / componente / módulo <br>
+**Com** alguma estratégia / recurso / condição <br>
+**Para descobrir** alguma determinada informação
+
+**Fluxo de um Teste Exploratório**
+
+Idéia -> Cenários a serem testados -> Execução desses cenários (explorações) -> Relatório
+
+De tudo isso podem aparecer erros, novas ideias que recomeçarão o ciclo, observações, dúvidas, entre outros.
