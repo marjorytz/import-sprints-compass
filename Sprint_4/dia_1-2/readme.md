@@ -95,3 +95,6 @@ Por fim, se a aplicação for rápida e boa, ela provavelmente será cara.
 Idéia -> Cenários a serem testados -> Execução desses cenários (explorações) -> Relatório
 
 De tudo isso podem aparecer erros, novas ideias que recomeçarão o ciclo, observações, dúvidas, entre outros.
+
+#### **Seção 2: Estratégias iniciais**
+
