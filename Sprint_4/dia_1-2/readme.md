@@ -98,3 +98,65 @@ De tudo isso podem aparecer erros, novas ideias que recomeçarão o ciclo, obser
 
 #### **Seção 2: Estratégias iniciais**
 
+**Baseado em Cenários**
+
+Uma vez que se tem um caso de uso, se pode entender o fluxo dele e a partir daí se faz algumas variações.
+
+* Adicionar Passos;
+
+* Remover Passos;
+* Alterar Passos;
+* Repetir Passos;
+* Substituir Passos;
+* Executar igual, mas diferente.
+
+**Baseado em Feedback**
+
+Não te traz novos cenários, mas sim onde você pode buscar esses novos cenários.
+
+* Densidade de erros reportados;
+
+* Priorização do especialista;
+* Criticidade de cenários;
+* Cobertura.
+
+**Baseado em Técnicas**
+
+O universo de possibilidades é infinito e você nunca vai conseguir testar tudo, porém existe um conjunto de técnicas que nos ajuda a reduzir essa quantidade infinita de possibilidades para um subconjunto menor e baseado na técnica ela vai tentar ajudar a mapear massas que atendam a um grupo mais de dados.
+
+*"Testar é selecionar um conjunto finito de cenários que representem um conjunto infinito de possibilidades"*
+
+**Técnica: Classe de Equivalência**
+
+Tenta mapear um conjunto infinito de possibilidades em um subconjunto finito para poder testá-los.
+
+As regras de negócio fazem com que essas possibilidades se dividam em grupos, sendo assim mais fáceis de serem testadas.
+
+As classes de equivalência vão se adaptar com a regra que está sendo aplicada, por exemplo, o país é dividido em 26 estados, desses estados pode se eleger um representante de cada estado para os testes.
+
+**Técnica: Valor Limite**
+
+Complementa a Classe de Equivalência, pega os limites das divisões de um conjunto. 
+
+**Técnica: Transição de Estados**
+
+A funcionalidade ou o módulo que você irá testar pode ser mapeada em uma máquina como se fosse uma máquina de estados. O sistema deve ter um número finito de estados e ações.
+
+**Tabela de Decisão**
+
+Tabela com os cenários possíveis baseadas nas regras.
+
+**Exemplo:**
+
+| Variáveis / Cenários | 1 | 2 | 3 | 4 |
+|----------------------|---|---|---|---|
+| Usuário Válido?      | V | V | F | F |
+| Senha Correta?       | V | F | V | F |
+| **Resultados:**                     |
+| Login com Sucesso   | X |   |   |   |
+| Falha no Login      |   | X | X | X |
+
+**Array Ortogonal**
+
+Tenta reduzir um conjunto maior em um conjunto menor, pensando na tabela de decisão.
+
