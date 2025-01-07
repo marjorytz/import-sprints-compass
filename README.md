@@ -10,11 +10,19 @@ O repositório está organizado em pastas, uma para cada sprint. Segue o detalha
 
 ```
 📂 Sprints_Compass
-    📂 Sprint1
+    📂 Sprint_1
     ├── assets
     ├── Dias
     ├── README.md
-    📂 Sprint2
+    📂 Sprint_2
+    ├── assets
+    ├── Dias
+    ├── README.md
+    📂 Sprint_3
+    ├── assets
+    ├── Dias
+    ├── README.md
+    📂 Sprint_4
     ├── assets
     ├── Dias
     ├── README.md
@@ -36,14 +44,28 @@ O repositório está organizado em pastas, uma para cada sprint. Segue o detalha
 
 * Entrega: Planejamento de testes, mapas mentais, requests no Postman.
 
+### Sprint 3 - Planejamento e Análise de Testes Análise, Planejamento e Execução de Testes
+* Objetivo: Planejamento e Análise de Testes, execução de testes em APIs REST complementando a Sprint 2.
+
+* Principais Tópicos DoR, DoD & Acceptance Criteria, Gestão de Issues.
+
+* Entrega: Planejamento de testes, mapas mentais, requests no Postman.
+
+### Sprint 4 - Testes Exploratórios & JavaScript
+* Objetivo: Testes exploratórios na API ServeRest, TDD com Mocha e Chai, criação da classe Calculadora em Javascript.
+
+* Principais Tópicos: Testes Exploratórios, Javascript, TDD com Mocha e Chai​​​​​​​, Newman.
+
+* Entrega: Planejamento da rota /carrinhos, calculadora com métodos e seus testes utilizando Mocha e Chai.
+
 ## Tecnologias e Ferramentas Utilizadas
 * Versionamento: Git, GitLab.
 
 * Banco de dados: PostgreSQL, MongoDB.
 
-* Testes de API: Postman, Swagger.
+* Testes de API: Postman, Swagger, Mocha e Chai.
 
-* Colaboração: Mapas mentais, User Stories.
+* Colaboração: Mapas mentais, User Stories, Jira.
 
 ## Como Contribuir
 Clone o repositório:
