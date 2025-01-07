@@ -58,8 +58,8 @@ describe('Testes de Divisão', () => {
         expect(resultado).to.be.equals(-2)
     })
     it('Deve dividir 5 por 0 resultando em Erro', () => {
-        let resultado = Calculadora.div(-4, 0)
-        expect(resultado).to.throw('Não é possível dividir por zero')
+        let resultado = Calculadora.div(5, 0)
+        expect(resultado).to.be.throw('Não é possível dividir por zero')
     })
 })
 
@@ -83,19 +83,19 @@ describe('Testes de Potenciação', () => {
 })
 
 describe('Testes de Fatorial', () => {
-    it('Deve o fatorial de 0 resultando em 1', () => {
+    it('Deve calcular o fatorial de 0 resultando em 1', () => {
         let resultado = Calculadora.fatorial(0)
         expect(resultado).to.be.equals(1)
     })
-    it('Deve o fatorial de -1 resultando em Erro', () => {
+    it('Deve calcular o fatorial de -1 resultando em Erro', () => {
         let resultado = Calculadora.fatorial(-1)
-        expect(resultado).to.throw('Entrada inválida')
+        expect(resultado).to.be.throw('Entrada inválida')
     })
-    it('Deve o fatorial de 5 resultando em 120', () => {
+    it('Deve calcular o fatorial de 5 resultando em 120', () => {
         let resultado = Calculadora.fatorial(5)
         expect(resultado).to.be.equals(120)
     })
-    it('Deve o fatorial de 7 resultando em 5040', () => {
+    it('Deve calcular o fatorial de 7 resultando em 5040', () => {
         let resultado = Calculadora.fatorial(7)
         expect(resultado).to.be.equals(5040)
     })
