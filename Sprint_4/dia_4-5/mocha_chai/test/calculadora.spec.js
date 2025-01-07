@@ -33,6 +33,36 @@ describe('Testes de Subtração', () => {
     })
 })
 
+describe('Testes de Multiplicação', () => {
+    it('Deve multiplicar 1 e 2 resultando em 2', () => {
+        let resultado = Calculadora.mult(1, 2)
+       expect(resultado).to.be.equals(2)
+    })
+    it('Deve multiplicar -4 e 2 resultando em -8', () => {
+        let resultado = Calculadora.mult(-4, 2)
+       expect(resultado).to.be.equals(-8)
+    })
+    it('Deve multiplicar -4 e 0 resultando em 0', () => {
+        let resultado = Calculadora.mult(-4, 0)
+       expect(resultado).to.be.equals(0)
+    })
+})
+
+describe('Testes de Divisão', () => {
+    it('Deve dividir 8 por 2 resultando em 4', () => {
+        let resultado = Calculadora.div(8, 2)
+       expect(resultado).to.be.equals(4)
+    })
+    it('Deve dividir -4 por 2 resultando em -2', () => {
+        let resultado = Calculadora.div(-4, 2)
+       expect(resultado).to.be.equals(-2)
+    })
+    it('Deve dividir 5 por 0 resultando em Erro', () => {
+        let resultado = Calculadora.div(-4, 0)
+       expect(resultado).to.throw("Não é possível dividir por zero")
+    })
+})
+
 /*
 Testes feitos como aprendizado
 describe('Meu primeiro teste', () => {
