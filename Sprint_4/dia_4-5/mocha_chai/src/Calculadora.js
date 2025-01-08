@@ -26,7 +26,7 @@ export default class Calculadora {
 
     static fatorial(n) {
         if (n < 0){
-            throw new Error('Entrada inválida');
+            throw new Error('Entrada inválida, fatorial não aceita números negativos');
         }
         
         if (n === 0 || n === 1) return 1;
