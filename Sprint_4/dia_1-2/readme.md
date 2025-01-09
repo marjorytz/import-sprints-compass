@@ -193,8 +193,50 @@ O Soap Opera tenta agrupar vários objetivos em um cenário apenas, assim conseg
 
 #### **Seção 5: Turismo**
 
+**Tours**
 
-
-
+*"Testes exploratórios sem uma boa estratégia é como um turista vagando pela cidade atrás de boas atrações. As técnicas são baseadas no conceito de Tours, generalizando procura-se aconselhar testadores de forma de se explorar uma aplicação da mesma forma que um guia turístico cria roteiros para os turistas conhecerem as principais atrações de uma cidade"*
 
 #### **Seção 6: Outras Estratégias**
+
+**Shoe Test**
+
+Espancar o teclado com um sapato. Algumas aplicações tem um comportamento estranho quando se aperta muitas teclas de uma vez.
+
+**Null, Zero, Vazio**
+
+Testar todos os campos com Null, zero, vazio, espaço, coisas do tipo.
+
+**Get one, Take one**
+
+Abrir duas instâncias, testar de um lado e testar simultaneamente do outro. Para testar quando, por exemplo, dois usuários estão acessando no mesmo momento.
+
+**Bookmark**
+
+Em aplicações web tem o link com a URL da aplicação, essa URL muda conforme você navega na aplicação. O bookmark seria o ato de armazenar informações dessas URLs.
+
+**Sabotagem**
+
+Entender o funcionamento da aplicação e quais são a suas dependências e tentar retirá-las e ver como a aplicação vai se comportar.
+
+**Ferramentas do Desenvolvedor**
+
+Ferramentas de desenvolvedor (inspecionar a página em outras palavras) que os browsers dão para as pessoas.
+
+**Requisições**
+
+Interações com a aplicação que serão enviadas para o backend dessa aplicação, o backend irá processar e irá retornar com uma resposta.
+
+**Responsividade e Acessibilidade**
+
+Para uma aplicação ter um layout responsivo, quer dizer que independente da resolução da tela, do tamanho que tenho disponível, os elementos dessa tela vão se adequar.
+
+**Segurança**
+
+Como se consegue proteger a aplicação de ataques?
+
+Devemos verificar todos os possíveis ataques que existem, na aplicação, para conseguir evita-los.
+
+**Banco de Dados**
+
+Olhando a aplicação e vendo como que os itens estão se relacionando, é possível que você possa inferir uma estrutura de banco de dados.
