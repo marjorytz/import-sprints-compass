@@ -160,3 +160,41 @@ Tabela com os cenários possíveis baseadas nas regras.
 
 Tenta reduzir um conjunto maior em um conjunto menor, pensando na tabela de decisão.
 
+#### **Seção 3: Personas**
+
+Persona é uma ferramente que vai te ajudar a conscientemente adotar hábitos e pensamentos de outras pessoas. É uma forma de tentar agrupar essa população mundial em pequenos grupos.
+
+Como criar uma persona:
+* Dar um nome de fácil relação com o perfil;
+
+* Criar um breve background;
+
+* Levantar um conjunto de características;
+
+* Anexar uma fotografia (ajuda a fixar melhor);
+
+* Mapear os hábitos e necessidades da persona e como ela poderia interagir com o sistema.
+
+#### **Seção 4: Soap Opera Scenarios**
+
+**Soap Opera Testing**
+
+*"Assim como novelas, esses testes são exagerados em termos de atividades, e condensados em termos de tempo"*
+
+O Soap Opera tenta agrupar vários objetivos em um cenário apenas, assim conseguindo ver o relacionamento entre esses cenários.
+
+* Testes devem ser engraçados e agressivos;
+
+* Escreva cenários improváveis, mas possíveis;
+
+* Escreva cenários exagerados e condensados;
+
+* Possui fase de design e execução separadas.
+
+#### **Seção 5: Turismo**
+
+
+
+
+
+#### **Seção 6: Outras Estratégias**
