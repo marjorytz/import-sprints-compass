@@ -327,5 +327,14 @@ Os testes foram implementados para validar cada operação, incluindo cenários 
 
 ---
 
-## **4. Conclusão**
+## **4. Links da Calculadora**
+
+[Link para a Calculadora](/Sprint_4/dia_4-5/mocha_chai/src/Calculadora.js)
+
+[Link para os Testes](/Sprint_4/dia_4-5/mocha_chai/test/calculadora.spec.js)
+
+---
+
+## **5. Conclusão**
 A classe Calculadora foi implementada com sucesso e os testes demonstram que as operações funcionam conforme o esperado. Os testes cobrem uma variedade de cenários para garantir a robustez do código.
+
