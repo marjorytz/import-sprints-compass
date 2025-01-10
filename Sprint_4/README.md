@@ -51,17 +51,12 @@ Os testes abrangem as seguintes rotas e funcionalidades:
 
 * Se os dados enviados forem inválidos (por exemplo, sem produtos), a API deve retornar status 400 Bad Request com uma mensagem de erro adequada, como "Produto não informado".
 
-**4.3. PUT /carrinhos/:id**
-* A atualização de um carrinho existente deve retornar status 200 OK com a mensagem "Registro alterado com sucesso".
-
-* Se o carrinho não for encontrado, a API deve retornar status 404 Not Found com a mensagem "Carrinho não encontrado".
-
-**4.4. DELETE /carrinhos/:id**
+**4.3. DELETE /carrinhos/:id**
 * A exclusão de um carrinho existente deve retornar status 200 OK com a mensagem "Registro excluído com sucesso".
 
 * Se o carrinho não existir, a API deve retornar status 404 Not Found com a mensagem "Carrinho não encontrado".
 
-**4.5. Validações Comuns**
+**4.4. Validações Comuns**
 * Todos os campos obrigatórios devem ser validados adequadamente e retornar erros apropriados se estiverem ausentes.
 
 * A API deve seguir os padrões RESTful em seus status codes e mensagens.
@@ -132,10 +127,7 @@ Os cenários abaixo representam os fluxos principais de testes, organizados por 
 
 * Recuperar carrinho com ID inexistente.
 
-### **5.7. Edição e Exclusão de Carrinhos**
-* Atualizar um carrinho existente com novos dados de produtos.
-
-* Atualizar carrinho inexistente.
+### **5.7. Exclusão de Carrinhos**
 
 * Enviar dados incompletos ou inválidos.
 
@@ -154,7 +146,7 @@ Os testes foram priorizados com base em criticidade e impacto no sistema:
 | Alta       | Cadastro e gerenciamento de produtos; Validação de token                     |
 | Alta       | Cadastro e Gerenciamento de Carrinhos                                        |
 | Média      | Atualização e exclusão de recursos; Restrições de cadastro                   |
-| Média      | Edição e Exclusão de Carrinhos                                               |
+| Média      | Exclusão de Carrinhos                                                        |
 | Baixa      | Casos de borda e validações adicionais (e-mails inválidos, campos faltantes) |
 
 ---
@@ -234,6 +226,7 @@ Para cada funcionalidade, os seguintes critérios devem ser atendidos:
 
 ### **Testes do projeto feito no JIRA**
 
+![Kanban JIRA](/Sprint_4/assets/kanban_testes_jira.jpg)
 
 ---
 
@@ -244,15 +237,139 @@ Todos os testes dos Critérios de Aceitação passaram em todas as validações,
 
 ### **Testes de Carrinhos**
 
+#### **Cadastrar Carrinho com produtos válidos e com token de autenticação**
+
+Tipo de teste: Funcional
+
+Passou nos testes
+
+![Cadastrar Carrinhos](/Sprint_4/assets/testes_carrinhos/cadastro_valido.jpg)
+
+#### **Não poder cadastrar mais de um Carrinho por pessoa**
+
+Tipo de teste: Funcional
+
+Passou nos testes
+
+![Cadastrar Carrinhos](/Sprint_4/assets/testes_carrinhos/cadastro_mais_de_um_ok.jpg)
+
+#### **Tentar cadastrar um Carrinho com autenticação inválida**
+
+Tipo de teste: Funcional
+
+Passou nos testes
+
+![Cadastrar Carrinhos](/Sprint_4/assets/testes_carrinhos/cadastro_token_invalida.jpg)
+
+#### **Cadastrar um Carrinho com produto com quantidade maior do que disponível**
+
+Tipo de teste: Funcional
+
+Passou nos testes
+
+![Cadastrar Carrinhos](/Sprint_4/assets/testes_carrinhos/cadastrar_quant_maior.jpg)
+
+#### **Cadastrar Carrinho com produto inexistente**
+
+Tipo de teste: Funcional
+
+Passou nos testes
+
+![Cadastrar Carrinhos](/Sprint_4/assets/testes_carrinhos/cadastrar_prod_inexistente.jpg)
+
+#### **Cadastrar Carrinho com produto duplicado**
+
+Tipo de teste: Funcional
+
+Passou nos testes
+
+![Cadastrar Carrinhos](/Sprint_4/assets/testes_carrinhos/cadastrar_prod_duplicado.jpg)
+
+---
+
+#### **Listar Carrinhos**
+
+Tipo de teste: Funcional
+
+Passou nos testes
+
+![Listar Carrinhos](/Sprint_4/assets/testes_carrinhos/listar_carrinhos_ok.jpg)
+
+#### **Buscar Carrinho com ID Válida**
+
+Tipo de teste: Funcional
+
+Passou nos testes
+
+![Buscar Carrinho](/Sprint_4/assets/testes_carrinhos/listar_id_valida_ok.jpg)
+
+#### **Buscar Carrinho com ID Inválida**
+
+Tipo de teste: Funcional
+
+Passou nos testes
+
+![Buscar Carrinho](/Sprint_4/assets/testes_carrinhos/buscar_id_invalida_ok.jpg)
+
+---
+
+#### **Cancelar compra com Carrinho válido**
+
+Tipo de teste: Funcional
+
+Passou nos testes
+
+![Cadastrar Carrinhos](/Sprint_4/assets/testes_carrinhos/cancelar_compra_valido.jpg)
+
+#### **Cancelar compra com Carrinho inexistente**
+
+Tipo de teste: Funcional
+
+Passou nos testes
+
+![Cadastrar Carrinhos](/Sprint_4/assets/testes_carrinhos/cancelar_compra_inexistente.jpg)
+
+#### **Concluir compra com Carrinho válido**
+
+Tipo de teste: Funcional
+
+Passou nos testes
+
+![Cadastrar Carrinhos](/Sprint_4/assets/testes_carrinhos/concluir_compra_valido.jpg)
+
+#### **Concluir compra com Carrinho inexistente**
+
+Tipo de teste: Funcional
+
+Passou nos testes
+
+![Cadastrar Carrinhos](/Sprint_4/assets/testes_carrinhos/concluir_compra_inexistente.jpg)
 
 ---
 
 ### **Testes que geraram Bugs**
 
+#### **Quantidade pode ser cadastrada como String**
+
+Ao cadastrar um produto em um Carrinho a quantidade de itens comprados é informada, essa quantidade pode ser informada como *String*, deveria estar validando apenas para tipo *inteiro*, assim a quantidade concatena com a *quantidadeTotal* ao concluir o cadastro.
+
+**Cadastro realizado:**
+
+![Cadastro Realizado](/Sprint_4/assets/testes_carrinhos/bugs/cadastro_quantidade_string.jpg)
+
+**Como fica ao buscar o Carrinho depois:**
+
+![Como fica o Cadastro](/Sprint_4/assets/testes_carrinhos/bugs/cadastro_realizado_quant_string.jpg)
+
 ---
 
 ### **Melhorias sugeridas**
 
+Ao buscar todos os carrinhos, a rota está exposta, qualquer pessoa pode ver qualquer carrinho, seria melhor se tivesse algum tipo de autenticação para ver apenas o meu carrinho.
+
+* Melhoria Sugerida: Usuário poder ver somente o seu Carrinho cadastrado.
+
+![Rota Buscar carrinhos](/Sprint_4/assets/testes_carrinhos/bugs/melhoria_rota_buscar.jpg)
 
 ---
 
