@@ -375,13 +375,17 @@ Ao buscar todos os carrinhos, a rota está exposta, qualquer pessoa pode ver qua
 
 ## **12. Gráficos**
 
----
+### **Visão Geral da Sprint**
+
+![Visão Geral](/Sprint_4/assets/visao_geral_sprint.jpg)
 
 ### **Testes realizados**
 
----
+![Testes Realizados](/Sprint_4/assets/testes_realizados.jpg)
 
 ### **Gráfico dos Testes realizados**
+
+![Gráfico dos Testes](/Sprint_4/assets/grafico_testes.png)
 
 ---
 
