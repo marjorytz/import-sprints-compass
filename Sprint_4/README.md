@@ -448,11 +448,19 @@ Os testes foram implementados para validar cada operação, incluindo cenários 
 
 ---
 
-## **4. Links da Calculadora**
+## **4. Links e Imagens**
+
+### **Calculadora**
 
 [Link para a Calculadora](/Sprint_4/dia_4-5/mocha_chai/src/Calculadora.js)
 
+![Códgio da Calculadora](/Sprint_4/assets/calculadora_codigo.png)
+
+### **Testes**
+
 [Link para os Testes](/Sprint_4/dia_4-5/mocha_chai/test/calculadora.spec.js)
+
+![Código dos testes](/Sprint_4/assets/testes_codigo.png)
 
 ---
 
