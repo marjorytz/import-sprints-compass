@@ -239,49 +239,49 @@ Todos os testes dos Critérios de Aceitação passaram em todas as validações,
 
 #### **Cadastrar Carrinho com produtos válidos e com token de autenticação**
 
-Tipo de teste: Funcional
+Tipo de teste: Funcional.
 
-Passou nos testes
+Passou nos testes.
 
 ![Cadastrar Carrinhos](/Sprint_4/assets/testes_carrinhos/cadastro_valido.jpg)
 
 #### **Não poder cadastrar mais de um Carrinho por pessoa**
 
-Tipo de teste: Funcional
+Tipo de teste: Funcional.
 
-Passou nos testes
+Passou nos testes.
 
 ![Cadastrar Carrinhos](/Sprint_4/assets/testes_carrinhos/cadastro_mais_de_um_ok.jpg)
 
 #### **Tentar cadastrar um Carrinho com autenticação inválida**
 
-Tipo de teste: Funcional
+Tipo de teste: Segurança.
 
-Passou nos testes
+Passou nos testes.
 
 ![Cadastrar Carrinhos](/Sprint_4/assets/testes_carrinhos/cadastro_token_invalida.jpg)
 
 #### **Cadastrar um Carrinho com produto com quantidade maior do que disponível**
 
-Tipo de teste: Funcional
+Tipo de teste: Funcional.
 
-Passou nos testes
+Passou nos testes.
 
 ![Cadastrar Carrinhos](/Sprint_4/assets/testes_carrinhos/cadastrar_quant_maior.jpg)
 
 #### **Cadastrar Carrinho com produto inexistente**
 
-Tipo de teste: Funcional
+Tipo de teste: Funcional.
 
-Passou nos testes
+Passou nos testes.
 
 ![Cadastrar Carrinhos](/Sprint_4/assets/testes_carrinhos/cadastrar_prod_inexistente.jpg)
 
 #### **Cadastrar Carrinho com produto duplicado**
 
-Tipo de teste: Funcional
+Tipo de teste: Funcional.
 
-Passou nos testes
+Passou nos testes.
 
 ![Cadastrar Carrinhos](/Sprint_4/assets/testes_carrinhos/cadastrar_prod_duplicado.jpg)
 
@@ -289,25 +289,25 @@ Passou nos testes
 
 #### **Listar Carrinhos**
 
-Tipo de teste: Funcional
+Tipo de teste: Funcional.
 
-Passou nos testes
+Passou nos testes.
 
 ![Listar Carrinhos](/Sprint_4/assets/testes_carrinhos/listar_carrinhos_ok.jpg)
 
 #### **Buscar Carrinho com ID Válida**
 
-Tipo de teste: Funcional
+Tipo de teste: Funcional.
 
-Passou nos testes
+Passou nos testes.
 
 ![Buscar Carrinho](/Sprint_4/assets/testes_carrinhos/listar_id_valida_ok.jpg)
 
 #### **Buscar Carrinho com ID Inválida**
 
-Tipo de teste: Funcional
+Tipo de teste: Segurança.
 
-Passou nos testes
+Passou nos testes.
 
 ![Buscar Carrinho](/Sprint_4/assets/testes_carrinhos/buscar_id_invalida_ok.jpg)
 
@@ -315,33 +315,33 @@ Passou nos testes
 
 #### **Cancelar compra com Carrinho válido**
 
-Tipo de teste: Funcional
+Tipo de teste: Funcional.
 
-Passou nos testes
+Passou nos testes.
 
 ![Cadastrar Carrinhos](/Sprint_4/assets/testes_carrinhos/cancelar_compra_valido.jpg)
 
 #### **Cancelar compra com Carrinho inexistente**
 
-Tipo de teste: Funcional
+Tipo de teste: Funcional.
 
-Passou nos testes
+Passou nos testes.
 
 ![Cadastrar Carrinhos](/Sprint_4/assets/testes_carrinhos/cancelar_compra_inexistente.jpg)
 
 #### **Concluir compra com Carrinho válido**
 
-Tipo de teste: Funcional
+Tipo de teste: Funcional.
 
-Passou nos testes
+Passou nos testes.
 
 ![Cadastrar Carrinhos](/Sprint_4/assets/testes_carrinhos/concluir_compra_valido.jpg)
 
 #### **Concluir compra com Carrinho inexistente**
 
-Tipo de teste: Funcional
+Tipo de teste: Funcional.
 
-Passou nos testes
+Passou nos testes.
 
 ![Cadastrar Carrinhos](/Sprint_4/assets/testes_carrinhos/concluir_compra_inexistente.jpg)
 
