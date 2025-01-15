@@ -168,3 +168,63 @@
     * Pré-Requisitos: Priorizar, Definir métricas, Ambiente, Ferramentas;
 
     * Estrutura: Pensar em performance desde o início, Entendimento de demanda, Criação de Scripts, Execução do Teste, Análise dos insumos coletados no Teste.
+
+---
+
+### Vídeo - Por que eu deveria testar a performance da minha API?
+
+#### **Quando deveria testar performance?**
+* Alteração/Melhoria em APIs que já trabalha com volume;
+
+* Nova API desenvolvida com projeção de volume;
+
+* Processamentos com volume que:
+    * Possuem grade de fechamento;
+
+    * Janelas específicas;
+
+    * Possuem Prazo de Expiração.
+
+* Concorrência:
+    * Muitos usuários simultâneos;
+
+    * Muitos Requests.
+
+* Previsão de aumento de acesso;
+
+* Garantir se auto scaling está funcionando como esperado;
+
+* Levar em consideração:
+    * Criticidade;
+
+    * Riscos;
+
+    * Contexto.
+
+#### **Por que teria problemas em negligenciar requisitos de performance?**
+* Falta de Direcionamento para o Desenvolvimento:
+    * Implementações Erradas;
+
+    * Modelagem de Banco de Dados;
+
+    * Decisões erradas de Infra-Estrutura.
+
+* Falta de visibilidade do impacto do negócio:
+    * Janelas de Processamento;
+
+    * Riscos de perdas clientes/receita.
+
+#### **Por que eu deveria testar a performance da minha API?**
+* Prevenção de problemas;
+
+* Direcionamento da melhor arquitetura para atender as necessidades de negócio;
+
+* Evitar retrabalhos;
+
+* Zelar pela reputação da aplicação;
+
+* Não causar danos aos clientes/usuários;
+
+* Garantir responsabilidade legal.
+
+---
