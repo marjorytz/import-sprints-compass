@@ -1,6 +1,6 @@
 ## Dia 1-2
 
-### Testes de Performance
+### Vídeo - Conceitos de Performance
 
 ### **Requisitos não Funcionais**
 
