@@ -85,3 +85,17 @@ Durante testes dinâmicos, alguns problemas comuns de desempenho podem surgir, i
 * **Tratamento inadequado de erros sob alta carga ou além do limite:** Aqui, o tempo de resposta é aceitável, mas o tratamento de erros é inadequado em altos níveis de carga. Defeitos subjacentes comuns incluem recursos insuficientes, filas e pilhas pequenas e configurações de tempo limite muito rápidas.
 
 Exemplos específicos desses problemas incluem um aplicativo web que não responde dentro de um prazo aceitável, um sistema que falha sob uma grande quantidade súbita de solicitações, sistemas que apresentam resposta lenta quando lidam com grandes volumes de dados, processamento em lote que não pode ser concluído a tempo e sistemas em tempo real que ficam sem memória suficiente ao lidar com grandes demandas de memória dinâmica.
+
+### Curso JMeter - Testes de performance (Seções 1, 2, 3, 4 e 11)
+
+Curso realizado, testes feitos na rota de usuários e login.
+
+#### Login
+
+**Árvore de Resultados**
+
+![Login - Árvore de Resultados](/Sprint_5/assets/arvore_results_users.jpg)
+
+**Login de 10 Usuários**
+
+![Login 10 usuários](/Sprint_5/assets/login_10_users.jpg)
