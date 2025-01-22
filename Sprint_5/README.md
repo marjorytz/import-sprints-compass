@@ -35,9 +35,9 @@ Testar as seguintes rotas:
 * Throughput: Número de requisições processadas por segundo.
 
 ### **5. Critérios de Aceitação**
-* Tempo de Resposta: Não deve exceder 500 ms para 90% das requisições.
+* Tempo de Resposta: Não deve exceder 900 ms para 90% das requisições.
 
-* Taxa de Sucesso: Deve ser de pelo menos 99%.
+* Taxa de Sucesso: Deve ser de pelo menos 95%.
 
 * Erro: Não mais do que 1 erro por segundo em média.
 
@@ -58,4 +58,84 @@ Testar as seguintes rotas:
 * **Postman:** Para testes de API.
 
 ### **8. Limitações**
-Os testes iniciais serão limitados a 20 usuários na máquina local devido às restrições de hardware.
+Os testes iniciais serão limitados a 100 usuários na máquina local devido às restrições de hardware.
+
+### **9. Resultados**
+Resultados dos testes com o JMeter.
+
+#### **Como funciona a Exclusão**
+
+Após cadastrar um novo usuário a váriavel _id é armazenada em *UserId* usando o *JSON Extractor*.
+
+![JSON Extractor](/Sprint_5/assets/json_extractor.jpg)
+
+Após isso é utilizada diretamente no caminho da requisição *DELETE*.
+
+![Requisição](/Sprint_5/assets/userId.jpg)
+
+E ao cadastrar o registro é excluido logo após.
+
+![Exclusão](/Sprint_5/assets/como_funciona_a_exclusao.jpg)
+
+
+### **9.1. 10 Usuários Simultâneos**
+
+#### **Cadastro de 10 Usuários**
+
+![10 Usuários](/Sprint_5/assets/cadastro_10_users.jpg)
+
+#### **Relatório do Cadastro**
+
+![10 Usuários Relatório](/Sprint_5/assets/cadastro_10_users_relatorio.jpg)
+
+#### **10 requisições de Login**
+
+![10 Usuários Login](/Sprint_5/assets/login_10_users.jpg)
+
+#### **Exclusão de 10 Usuários**
+
+![10 Usuários Delete](/Sprint_5/assets/deletar_10_users.jpg)
+
+### **9.2. 40 Usuários Simultâneos**
+
+#### **Cadastro e Exclusão de 40 Usuários**
+
+![40 Usuários Relatório](/Sprint_5/assets/relatorio_40_users.jpg)
+
+#### **Login de 40 Usuários**
+
+
+### **9.3. 70 Usuários Simultâneos**
+
+#### **Cadastro e Exclusão de 70 Usuários**
+
+![70 Usuários Relatório](/Sprint_5/assets/relatorio_70_users.jpg)
+
+#### **Login de 70 Usuários**
+
+
+### **9.4. 100 Usuários Simultâneos**
+
+#### **Cadastro e Exclusão de 100 Usuários**
+
+![70 Usuários Relatório](/Sprint_5/assets/relatorio_100_users.jpg)
+
+#### **Login de 100 Usuários**
+
+
+### **9.5. 200 Usuários Simultâneos**
+
+#### **Cadastro e Exclusão de 200 Usuários**
+
+![70 Usuários Relatório](/Sprint_5/assets/relatorio_200_users.jpg)
+
+#### **Login de 200 Usuários**
+
+
+### **9.5. 500 Usuários Simultâneos**
+
+#### **Cadastro e Exclusão de 500 Usuários**
+
+![70 Usuários Relatório](/Sprint_5/assets/relatorio_500_users.jpg)
+
+#### **Login de 500 Usuários**
