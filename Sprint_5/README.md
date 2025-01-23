@@ -170,11 +170,11 @@ E ao cadastrar o registro é excluido logo após.
 
 ### **9.5. 500 Usuários Simultâneos**
 
-Com 500 Usuários simultâneos o hardware chegou a 70% do uso da CPU, comprometendo o real funcionamento da API, deixando ela mais lenta, com isso várias requisições de Cadastro (POST) e Exclusão (DELETE) passaram de 900ms (tempo máximo definido para cada requisição).
+Com 500 Usuários simultâneos o hardware chegou a 80% do uso da CPU, comprometendo o real funcionamento da API, deixando ela mais lenta, com isso várias requisições de Cadastro (POST) e Exclusão (DELETE) passaram de 900ms (tempo máximo definido para cada requisição).
 
 #### **Cadastro e Exclusão de 500 Usuários**
 
-![500 Usuários Relatório](/Sprint_5/assets/cadastro_exclusão)
+![500 Usuários Relatório](/Sprint_5/assets/cadastro_exclusão/cadastro_exclusao_500_users_relatorio.jpg)
 
 **Erro: Tempo maior que 900 ms**
 
