@@ -7,7 +7,200 @@
 
 ---
 
-## Planejamento de Testes de Performance
+# Planejamento de Testes - API ServeRest
+
+## **1. Objetivo**
+Garantir a validação completa das funcionalidades das rotas `/usuarios`, `/login`, `/produtos` e `/carrinhos` da API ServeRest, cobrindo cenários críticos e fluxos de negócio, bem como assegurar a conformidade com os critérios de aceitação definidos.
+
+---
+
+## **2. Escopo**
+
+Os testes abrangem as seguintes rotas e funcionalidades:
+* Rota `/usuarios`: Cadastro, listagem, atualização e exclusão de usuários.
+
+* Rota `/login`: Autenticação com geração e validação de token.
+
+* Rota `/produtos`: Cadastro, listagem, atualização e exclusão de produtos.
+
+* Rota `/carrinhos`: Cadastro, listagem, atualização e exclusão de carrinhos.
+
+---
+
+## **3. Estratégia de Testes**
+
+### **Tipos de Testes:**
+* **Testes Funcionais:** Validação de regras de negócio e critérios de aceitação.
+
+* **Testes de API:** Validação dos endpoints com ferramentas como Postman.
+
+* **Testes Automatizados:** Implementação de scripts automatizados para cenários críticos e repetitivos.
+
+* **Testes Exploratórios:** Identificação de comportamentos não documentados ou erros de borda.
+
+### **Ferramentas Utilizadas:**
+* Postman para execução manual.
+
+* Documentação do ServeRest para análise dos endpoints.
+
+---
+
+## **4. Cenários Macro**
+
+Os cenários abaixo representam os fluxos principais de testes, organizados por funcionalidade:
+
+### **4.1. Cadastro e Autenticação de Usuário**
+* Cadastro de um novo usuário válido.
+
+* Listagem e validação de usuários cadastrados.
+
+* Login com credenciais válidas.
+
+* Login com credenciais inválidas (e-mail ou senha incorretos).
+
+* Validação de token Bearer gerado após login.
+
+### **4.2. Gestão de Usuários**
+* Atualização de um usuário existente.
+
+* Exclusão de usuários cadastrados.
+
+* Validação de restrições, como:
+  * E-mails duplicados.
+
+  * Campos obrigatórios ausentes.
+
+  * Senhas fora do padrão.
+
+### **4.3. Acesso Não Autenticado**
+* Tentativa de acessar qualquer rota protegida sem autenticação.
+
+* Validação de retorno de status 401 para rotas protegidas.
+
+### **4.4. Cadastro e Gerenciamento de Produtos**
+* Cadastro de um produto com dados válidos.
+
+* Listagem de produtos cadastrados.
+
+* Atualização e exclusão de produtos existentes.
+
+* Validação de restrições, como:
+  * Nome duplicado.
+
+  * Exclusão de produtos vinculados a carrinhos.
+
+### **4.5. Validação de Token**
+* Uso de token válido para acessar rotas protegidas.
+
+* Validação de expiração do token após 10 minutos.
+
+* Tentativa de acesso com token expirado.
+
+### **4.6. Cadastro e Gerenciamento de Carrinhos**
+* Criar um carrinho com produtos válidos.
+
+* Tentar criar um carrinho sem produtos.
+
+* Enviar dados inválidos (ex.: ID do produto inexistente).
+
+* Recuperar todos os carrinhos com sucesso.
+
+* Recuperar detalhes de um carrinho específico existente.
+
+* Recuperar carrinho com ID inexistente.
+
+### **4.7. Exclusão de Carrinhos**
+
+* Enviar dados incompletos ou inválidos.
+
+* Excluir um carrinho existente com sucesso.
+
+* Tentar excluir um carrinho inexistente.
+
+---
+
+## **5. Priorização dos Cenários**
+Os testes foram priorizados com base em criticidade e impacto no sistema:
+
+| Prioridade | Cenário                                                                      |
+|------------|------------------------------------------------------------------------------|
+| Alta       | Cadastro e autenticação de usuários; Acesso não autenticado                  |
+| Alta       | Cadastro e gerenciamento de produtos; Validação de token                     |
+| Alta       | Cadastro e Gerenciamento de Carrinhos                                        |
+| Média      | Atualização e exclusão de recursos; Restrições de cadastro                   |
+| Média      | Exclusão de Carrinhos                                                        |
+| Baixa      | Casos de borda e validações adicionais (e-mails inválidos, campos faltantes) |
+
+---
+
+## **6. Testes Candidatos à Automação**
+Os seguintes testes serão automatizados inicialmente:
+
+### **6.1. Rota `/usuarios`**
+* Cadastro de usuário válido.
+
+* Cadastro de usuário com e-mail duplicado.
+
+* Atualização e exclusão de usuários existentes.
+
+* Listagem de usuários cadastrados.
+
+### **6.2. Rota `/login`**
+* Login com credenciais válidas.
+
+* Login com e-mail não cadastrado.
+
+* Login com senha inválida.
+
+* Validação de token expirado.
+
+### **6.3. Rota `/produtos`**
+* Cadastro de produto válido.
+
+* Cadastro de produto com nome duplicado.
+
+* Listagem de produtos.
+
+* Exclusão de produtos vinculados a carrinhos.
+
+### **6.4. Rota `/carrinhos`**
+* Cadastro de carrinho válido.
+
+* Cadastro de carrinho com nome duplicado.
+
+* Listagem de carrinhos.
+
+---
+
+## **7. DoR e DoD**
+
+### **Definition of Ready (DoR):**
+* Documentação clara sobre os endpoints.
+
+* Casos de teste definidos e revisados.
+
+### **Definition of Done (DoD):**
+* Todos os testes manuais e automatizados concluídos.
+
+* Issues documentadas e relatadas.
+
+* Critérios de aceitação atendidos.
+
+---
+
+## **8. Critérios de Aceitação**
+Para cada funcionalidade, os seguintes critérios devem ser atendidos:
+* Conformidade com a documentação (ServeRest).
+
+* Cobertura mínima dos cenários principais.
+
+* Evidências de execução dos testes, incluindo logs e capturas de tela.
+
+* Relatórios de automação documentando os resultados.
+
+---
+
+## Planejamento de Testes de Performance - JMeter
 
 ### **1. Objetivo do Teste**
 Avaliar o desempenho das rotas principais da API ServeRest sob diferentes condições de carga para garantir que elas atendam aos requisitos de tempo de resposta e estabilidade.
@@ -223,5 +416,11 @@ Com 500 Usuários simultâneos o hardware chegou a 80% do uso da CPU, compromete
 #### **Login**
 
 #### **Listagem**
+
+---
+
+### **10. Dashboard dos Testes**
+
+Dashboard dos testes
 
 ---
