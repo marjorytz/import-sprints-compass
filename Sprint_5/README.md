@@ -267,12 +267,12 @@ Testar as seguintes rotas:
 ---
 
 ### **8. Limitações**
-Os testes iniciais serão limitados a 500 usuários na máquina local devido às restrições de hardware.
+Os testes iniciais serão limitados a 600 usuários na máquina local devido às restrições de hardware.
 
 ---
 
 ### **9. Resultados**
-Resultados dos testes com o JMeter.
+Resultados dos testes com o JMeter, descobrindo o máximo da CPU.
 
 #### **Como funciona a Exclusão**
 
@@ -399,28 +399,59 @@ Com 500 Usuários simultâneos o hardware chegou a 80% do uso da CPU, compromete
 
 ---
 
-### **9.7. 100 Usuários fazendo 10 Iterações (1000 Requisições no total)**
+### **10. Cenários de Teste**
 
-#### **Cadastro e Exclusão**
+#### **10.1 Teste de Carga**
+* Objetivo: Avaliar a capacidade da API em lidar com um número crescente de requisições simultâneas.
 
-#### **Login**
+* Configuração:
+  * Threads (Usuários Virtuais): Iniciar com 10 e aumentar progressivamente até 200.
 
-#### **Listagem**
+  * Ramp-Up: Distribuir os usuários ao longo do tempo (ex: 10 usuários a cada 10 segundos).
+
+  * Duração: 1 minuto.
+
+* Métricas Avaliadas: Tempo de resposta, taxa de erros, throughput (requisições por segundo).
+
+### **10.2 Teste de Estresse**
+* Objetivo: Identificar o limite máximo da API e como ela se comporta sob carga extrema.
+
+* Configuração:
+  * Threads: Iniciar com 200 e aumentar até encontrar o ponto de falha.
+
+  * Ramp-Up: Tempo curto (ex: 50 usuários a cada 5 segundos).
+
+  * Duração: 1 minuto.
+
+* Métricas Avaliadas: Ponto de degradação, tempo médio de resposta, percentual de erros.
+
+### **10.3 Teste de Pico**
+* Objetivo: Testar a API com picos repentinos de requisições e avaliar sua recuperação.
+
+* Configuração:
+  * Threads: Alternar rapidamente entre 50, 100 e 200 usuários.
+
+  * Ramp-Up: Alternâncias rápidas e abruptas.
+
+  * Duração: 1 minuto.
+
+* Métricas Avaliadas: Tempo de resposta após os picos, estabilidade da API, percentual de falhas.
 
 ---
 
-### **9.8. 10 Usuários fazendo infinitas Iterações por 60 segundos**
+### **11. Resultados dos Cenários de Teste**
 
-#### **Cadastro e Exclusão**
+#### **11.1 Teste de Carga**
 
-#### **Login**
 
-#### **Listagem**
+#### **11.2 Teste de Estresse**
 
----
 
-### **10. Dashboard dos Testes**
+#### **11.3 Teste de Pico**
 
-Dashboard dos testes
 
 ---
+
+### **12. Conclusão**
+
+Este planejamento visa garantir que a rota de usuários da ServeRest tenha um desempenho adequado sob diferentes cenários de carga. Os testes fornecerão insights valiosos para possíveis melhorias na aplicação.
