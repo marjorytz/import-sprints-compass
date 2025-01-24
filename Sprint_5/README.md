@@ -301,7 +301,7 @@ E ao cadastrar o registro é excluido logo após.
 
 **Erro: Requisição lenta, maior que 900 ms**
 
-![Requisição lenta](/Sprint_5/assets/login//erro_login_10.jpg)
+![Requisição lenta](/Sprint_5/assets/login/erro_login_10.jpg)
 
 #### **Exclusão de 10 Usuários**
 
@@ -405,11 +405,11 @@ Com 500 Usuários simultâneos o hardware chegou a 80% do uso da CPU, compromete
 * Objetivo: Avaliar a capacidade da API em lidar com um número crescente de requisições simultâneas.
 
 * Configuração:
-  * Threads (Usuários Virtuais): Iniciar com 10 e aumentar progressivamente até 200.
+  * Threads: 50 requisições simultâneas.
 
-  * Ramp-Up: Distribuir os usuários ao longo do tempo (ex: 10 usuários a cada 10 segundos).
+  * Ramp-Up: 180 segundos.
 
-  * Duração: 1 minuto.
+  * Duração: 2 minutos e 30 segundos.
 
 * Métricas Avaliadas: Tempo de resposta, taxa de erros, throughput (requisições por segundo).
 
@@ -417,11 +417,11 @@ Com 500 Usuários simultâneos o hardware chegou a 80% do uso da CPU, compromete
 * Objetivo: Identificar o limite máximo da API e como ela se comporta sob carga extrema.
 
 * Configuração:
-  * Threads: Iniciar com 200 e aumentar até encontrar o ponto de falha.
+  * Threads: 300 usuários simultâneos.
 
-  * Ramp-Up: Tempo curto (ex: 50 usuários a cada 5 segundos).
+  * Ramp-Up: 120 segundos
 
-  * Duração: 1 minuto.
+  * Duração: 30 segundos.
 
 * Métricas Avaliadas: Ponto de degradação, tempo médio de resposta, percentual de erros.
 
@@ -429,26 +429,53 @@ Com 500 Usuários simultâneos o hardware chegou a 80% do uso da CPU, compromete
 * Objetivo: Testar a API com picos repentinos de requisições e avaliar sua recuperação.
 
 * Configuração:
-  * Threads: Alternar rapidamente entre 50, 100 e 200 usuários.
+  * Threads: 200 usuários simultâneos.
 
-  * Ramp-Up: Alternâncias rápidas e abruptas.
+  * Ramp-Up: 20 segundos.
 
-  * Duração: 1 minuto.
+  * Duração: 20 segundos.
 
 * Métricas Avaliadas: Tempo de resposta após os picos, estabilidade da API, percentual de falhas.
 
+### **10.4 Teste de Resistência**
+* Objetivo: Avaliar a estabilidade da API sob carga contínua por um longo período.
+
+* Configuração:
+* Threads: 20 usuários simultâneos
+
+Ramp-Up Period: 120 segundos
+
+Duração: 3 minutos e 30 segundos
+
+Métrica-chave: Estabilidade da API ao longo do tempo, consumo de recursos do servidor
 ---
 
 ### **11. Resultados dos Cenários de Teste**
 
 #### **11.1 Teste de Carga**
 
+![Relatório](/Sprint_5/assets/teste_carga_relatorio.jpg)
+
+![Gráfico](/Sprint_5/assets/teste_carga.jpg)
+
 
 #### **11.2 Teste de Estresse**
 
+![Relatório](/Sprint_5/assets/teste_estresse_relatorio.jpg)
+
+![Gráfico](/Sprint_5/assets/teste_estresse.jpg)
 
 #### **11.3 Teste de Pico**
 
+![Relatório](/Sprint_5/assets/teste_pico_relatorio.jpg)
+
+![Gráfico](/Sprint_5/assets/teste_pico.jpg)
+
+#### **11.4 Teste de Resistência**
+
+![Relatório](/Sprint_5/assets/teste_resistencia_relatorio.jpg)
+
+![Gráfico](/Sprint_5/assets/teste_resistencia.jpg)
 
 ---
 
