@@ -219,10 +219,10 @@ Testar as seguintes rotas:
 
 ### **3. Volumetria (Carga de Usuários)**
 * **Fase Inicial:**
-    Começar com 10 usuários simultâneos.
+    Começar com 20 usuários simultâneos.
 
 * **Escalonamento:**
-    Gradualmente aumentar a carga até 1000 usuários simultâneos para verificar o comportamento da API sob cargas mais pesadas.
+    Gradualmente aumentar a carga até 600 usuários simultâneos para verificar o comportamento da API sob cargas mais pesadas.
 
 ---
 
@@ -251,9 +251,9 @@ Testar as seguintes rotas:
 ### **6. Plano de Execução**
 * Preparação: Configurar o ambiente de testes, incluindo JMeter e scripts para cada rota.
 
-* Execução Inicial: Testar com 10 usuários simultâneos.
+* Execução Inicial: Testar com 20 usuários simultâneos.
 
-* Escalonamento Gradual: Aumentar a carga em incrementos de 10 usuários até atingir 100 usuários.
+* Escalonamento Gradual: Aumentar a carga em incrementos de 20 usuários até atingir 600 usuários.
 
 * Análise: Monitorar as métricas durante cada fase e ajustar conforme necessário.
 
@@ -267,7 +267,7 @@ Testar as seguintes rotas:
 ---
 
 ### **8. Limitações**
-Os testes iniciais serão limitados a 600 usuários na máquina local devido às restrições de hardware.
+Os testes iniciais serão limitados a 500 usuários na máquina local devido às restrições de hardware.
 
 ---
 
