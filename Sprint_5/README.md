@@ -288,32 +288,9 @@ E ao cadastrar o registro é excluido logo após.
 
 ![Exclusão](/Sprint_5/assets/cadastro_exclusão/como_funciona_a_exclusao.jpg)
 
-
-### **9.1. 10 Usuários Simultâneos**
-
-#### **Cadastro de 10 Usuários**
-
-![10 Usuários](/Sprint_5/assets/cadastro_exclusão/cadastro_10_users.jpg)
-
-#### **10 requisições de Login**
-
-![10 Usuários Login](/Sprint_5/assets/login/login_10_users.jpg)
-
-**Erro: Requisição lenta, maior que 900 ms**
-
-![Requisição lenta](/Sprint_5/assets/login/erro_login_10.jpg)
-
-#### **Exclusão de 10 Usuários**
-
-![10 Usuários Delete](/Sprint_5/assets/cadastro_exclusão/deletar_10_users.jpg)
-
-#### **Relatório**
-
-![10 Usuários Relatório](/Sprint_5/assets/10_users_relatorio.jpg)
-
 ---
 
-### **9.2. 40 Usuários Simultâneos**
+### **9.1. 40 Usuários Simultâneos**
 
 #### **Cadastro e Exclusão de 40 Usuários**
 
@@ -329,7 +306,7 @@ E ao cadastrar o registro é excluido logo após.
 
 ---
 
-### **9.3. 100 Usuários Simultâneos**
+### **9.2. 100 Usuários Simultâneos**
 
 #### **Cadastro e Exclusão de 100 Usuários**
 
@@ -345,7 +322,7 @@ E ao cadastrar o registro é excluido logo após.
 
 ---
 
-### **9.4. 200 Usuários Simultâneos**
+### **9.3. 200 Usuários Simultâneos**
 
 #### **Cadastro e Exclusão de 200 Usuários**
 
@@ -361,7 +338,7 @@ E ao cadastrar o registro é excluido logo após.
 
 ---
 
-### **9.5. 500 Usuários Simultâneos**
+### **9.4. 500 Usuários Simultâneos**
 
 Com 500 Usuários simultâneos o hardware chegou a 80% do uso da CPU, comprometendo o real funcionamento da API, deixando ela mais lenta, com isso várias requisições de Cadastro (POST) e Exclusão (DELETE) passaram de 900ms (tempo máximo definido para cada requisição).
 
@@ -384,18 +361,6 @@ Com 500 Usuários simultâneos o hardware chegou a 80% do uso da CPU, compromete
 #### **500 Requisições de Listagem de Usuário**
 
 ![500 Requisições de Listagem de Usuário](/Sprint_5/assets/listagem/listagem_500_users_relatorio.jpg)
-
----
-
-### **9.6. 600 Usuários Simultâneos**
-
-#### **600 Requisições de Login**
-
-![600 Requisições de Login](/Sprint_5/assets/login/login_600_users_relatorio.jpg)
-
-#### **600 Requisições de Listagem de Usuário**
-
-![600 Requisições de Listagem de Usuário](/Sprint_5/assets/listagem/listagem_600_users_relatorio.jpg)
 
 ---
 
@@ -457,7 +422,6 @@ Métrica-chave: Estabilidade da API ao longo do tempo, consumo de recursos do se
 ![Relatório](/Sprint_5/assets/teste_carga_relatorio.jpg)
 
 ![Gráfico](/Sprint_5/assets/teste_carga.jpg)
-
 
 #### **11.2 Teste de Estresse**
 
