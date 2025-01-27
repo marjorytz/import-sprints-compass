@@ -386,7 +386,7 @@ Com 500 Usuários simultâneos o hardware chegou a 80% do uso da CPU, compromete
 
   * Ramp-Up: 120 segundos
 
-  * Duração: 300 segundos.
+  * Duração: 5 minutos.
 
 * Métricas Avaliadas: Ponto de degradação, tempo médio de resposta, percentual de erros.
 
@@ -406,11 +406,11 @@ Com 500 Usuários simultâneos o hardware chegou a 80% do uso da CPU, compromete
 * Objetivo: Avaliar a estabilidade da API sob carga contínua por um longo período.
 
 * Configuração:
-  * Threads: 20 usuários simultâneos
+  * Threads: 20 usuários simultâneos.
 
-  * Ramp-Up Period: 120 segundos
+  * Ramp-Up: 120 segundos.
 
-  * Duração: 3 minutos e 30 segundos
+  * Duração: 3 minutos e 30 segundos.
 
 * Métrica-chave: Estabilidade da API ao longo do tempo, consumo de recursos do servidor
 
