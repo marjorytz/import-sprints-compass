@@ -386,7 +386,7 @@ Com 500 Usuários simultâneos o hardware chegou a 80% do uso da CPU, compromete
 
   * Ramp-Up: 120 segundos
 
-  * Duração: 30 segundos.
+  * Duração: 300 segundos.
 
 * Métricas Avaliadas: Ponto de degradação, tempo médio de resposta, percentual de erros.
 
