@@ -1,7 +1,7 @@
 ## Dia 3
-Realizar o curso da Udemy  - Performance Test - Primeiros passos com o K6
+Realizar o curso da Udemy - Performance Test - Primeiros passos com o K6
 
-## Primeiros passos com K6
+## Udemy - Primeiros passos com K6
 
 ### Tipos de teste de Performance
 
