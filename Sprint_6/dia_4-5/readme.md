@@ -61,3 +61,6 @@ Documentação do HTML Reporter: [Documentação](https://github.com/benc-uk/k6-
 ---
 
 #### Vídeo - Apreendendo a utilizar os options em seus testes de carga
+
+**O que é o Options no K6?**<br>
+São opções que configuram o comportamento de execução de teste no K6. Por exemplo, as opções são como você define tags de teste, limites, agentes do usuário e o número de usuários virtuais e iterações.

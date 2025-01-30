@@ -16,7 +16,7 @@ export default function () {
     GetUsuariosFailRate.add(res.status == 0 || res.status > 399);
     GetUsuariosSuccessRate.add(res.status < 399);*/
 
-    let durationMsg = 'Max Duration ${1000/1000}s';
+    let durationMsg = 'Falha na execução do cenário de teste Listar Usuarios (users)';
 
     if(!check(res, {
         'is status code 200 - Usuarios': (r) => r.status === 200,
