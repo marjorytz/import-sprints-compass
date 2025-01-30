@@ -18,4 +18,5 @@ Refere-se ao teste como um subconjunto do processo de um teste de **desempenho d
 
 #### Vídeo - Como configurar uma rampa de VUs (usuários simultâneos) nos seus testes de carga na ferramenta k6?
 
-
+**O que é uma rampa de VUs?**<br>
+Se trata de uma execução de interações configurada um período de tempo especificado em seus testes de carga.
