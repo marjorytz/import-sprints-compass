@@ -6,7 +6,7 @@ import { check, fail } from 'k6';
 /*export let GetUsuariosDuration = new Trend('get_usuarios_duration'); // Tempo da requisição
 export let GetUsuariosFailRate = new Rate('get_usuarios_fail_rate'); // Porcentagem de Falhas
 export let GetUsuariosSuccessRate = new Rate('get_usuarios_success_rate'); // Porcentagem de Sucessos
-export let GetUsuariosReqs = new Rate('get_usuarios_reqs'); // Porcentagem de requisições*/
+export let GetUsuariosReqs = new Counter('get_usuarios_reqs'); // Quantidade de requisições*/
 
 export default function () {
     let res = http.get('http://localhost:3000/usuarios')
