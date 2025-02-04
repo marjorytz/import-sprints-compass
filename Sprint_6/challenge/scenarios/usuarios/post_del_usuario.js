@@ -1,20 +1,21 @@
 import http from 'k6/http';
 import { sleep } from 'k6';
 import { Trend, Rate, Counter } from 'k6/metrics';
+import { randomString } from 'https://jslib.k6.io/k6-utils/1.2.0/index.js';
 import { check, fail } from 'k6';
 
 const BASE_URL = 'http://localhost:3000'
 
 export const metrics = {
-    taxaDeSucessoCad: new Rate('taxa_sucesso_cadastro'),
-    taxaDeErroCad: new Rate('taxa_erro_cadastro'),
-    tempoExecucaoCad: new Trend('tempo_execucao_cadastro'),
-    quantRequisicoesCad: new Counter('quant_requisições_cadastro'),
+    taxaDeSucessoCad: new Rate('taxa_sucesso_cadastro_user'),
+    taxaDeErroCad: new Rate('taxa_erro_cadastro_user'),
+    tempoExecucaoCad: new Trend('tempo_execucao_cadastro_user'),
+    quantRequisicoesCad: new Counter('quant_requisicoes_cadastro_user'),
 
-    taxaDeSucessoDel: new Rate('taxa_sucesso_exclusão'),
-    taxaDeErroDel: new Rate('taxa_erro_exclusão'),
-    tempoExecucaoDel: new Trend('tempo_execucao_exclusão'),
-    quantRequisicoesDel: new Counter('quant_requisições_exclusão')
+    taxaDeSucessoDel: new Rate('taxa_sucesso_exclusao_user'),
+    taxaDeErroDel: new Rate('taxa_erro_exclusao_user'),
+    tempoExecucaoDel: new Trend('tempo_execucao_exclusao_user'),
+    quantRequisicoesDel: new Counter('quant_requisicoes_exclusao_user')
 }
 
 // Payload: Criar usuário
@@ -22,7 +23,7 @@ function gerarUsers() {
     const random = randomString(8);
     return {
         nome: `Teste User ${random}`,
-        email: `teste_${random}@compass.com`,
+        email: `teste.${random}@compass.com`,
         password: 'test123',
         administrador: 'true'
     };
@@ -36,7 +37,7 @@ export default function () {
         } };
 
     // Chama a função Criar usuário
-    const user = gerarUsers;
+    const user = gerarUsers();
 
     // Mensagem de duração
     let durationMsgC = 'Falha na execução do cenário de teste Cadastrar Usuário (tempo de execução > 900ms)';
@@ -59,7 +60,7 @@ export default function () {
     }
 
     // Guarda a ID do usuário criado
-    let userId = res.json('_id');
+    let userId = cadUsersRes.json('_id');
 
     sleep(2);
 
@@ -72,8 +73,8 @@ export default function () {
         let deleteUserRes = http.del(`${BASE_URL}/usuarios/${userId}`, null, userHeaders);
 
         // Métricas criadas de exclusão
-        metrics.taxaDeSucessoDel.add(deleteUserRes.status === 201);
-        metrics.taxaDeErroDel.add(deleteUserRes.status !== 201);
+        metrics.taxaDeSucessoDel.add(deleteUserRes.status === 200);
+        metrics.taxaDeErroDel.add(deleteUserRes.status !== 200);
         metrics.tempoExecucaoDel.add(deleteUserRes.timings.duration);
         metrics.quantRequisicoesDel.add(1);
 
