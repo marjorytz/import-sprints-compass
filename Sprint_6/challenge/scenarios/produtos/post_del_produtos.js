@@ -21,7 +21,7 @@ export const metrics = {
 
 // Função para gerar um produto aleatório
 function gerarProds() {
-    const random = randomString(8);
+    const random = randomString(6);
     return {
         nome: `Produto Teste ${random}`,
         preco: Math.floor(Math.random() * 1000),

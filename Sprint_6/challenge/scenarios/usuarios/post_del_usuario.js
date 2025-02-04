@@ -20,7 +20,7 @@ export const metrics = {
 
 // Payload: Criar usuário
 function gerarUsers() {
-    const random = randomString(8);
+    const random = randomString(6);
     return {
         nome: `Teste User ${random}`,
         email: `teste.${random}@compass.com`,
