@@ -2,7 +2,7 @@ import http from 'k6/http';
 import { sleep } from 'k6';
 import { Trend, Rate, Counter } from 'k6/metrics';
 import { check, fail } from 'k6';
-import { getTokenLogin } from '../login/post_login.js'; // Importa o Token
+import post_login from '../login/post_login.js'; // Importa o Token
 import { randomString } from 'https://jslib.k6.io/k6-utils/1.2.0/index.js';
 
 const BASE_URL = 'http://localhost:3000';
@@ -30,8 +30,8 @@ function gerarProds() {
     };
 }
 
-export default function () {    
-    let token = getTokenLogin(); // Obtém o token de autenticação
+export default function () {  
+    let token = post_login(); // Obtém o token de autenticação
     if (!token) {
         fail('Erro: Token de autenticação não foi obtido!');
     }
