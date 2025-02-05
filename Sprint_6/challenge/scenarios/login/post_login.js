@@ -19,23 +19,19 @@ export const metrics = {
 }
 
 export default function () {
-
+    // Seleciona um usuário aleatório do array
     const usuario = usuarios[Math.floor(Math.random() * usuarios.length)];
 
     console.log(`Tentando login com usuário: ${usuario.email}`);
 
-    let payload = {
+    // Realiza o login
+    const res = http.post(`${BASE_URL}/login`, JSON.stringify({
         email: usuario.email,
         password: usuario.password
-    };
+    }), {
+        headers: { 'Content-Type': 'application/json' }
+    });
 
-    let headers = { 
-        headers: { 
-            'Content-Type': 'application/json' 
-        } };
-
-    let res = http.post(`${BASE_URL}/login`, JSON.stringify(payload), headers);
-    
     let durationMsg = 'Falha na execução do cenário de teste Login';
 
     // Métricas criadas para login
@@ -49,6 +45,13 @@ export default function () {
         'max duration - Login': (r) => r.timings.duration < 900, 
     })){
         fail(durationMsg);
+    }
+
+    // Tratamento de erro para login
+    if (res.status !== 200) {
+        console.error(`Erro no login para ${usuario.email}: ${res.status} - ${res.body}`);
+    } else {
+        console.log(`Login bem-sucedido para ${usuario.email}`);
     }
 
     return res.json('authorization'); // Retorna o token

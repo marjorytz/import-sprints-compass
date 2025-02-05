@@ -14,3 +14,89 @@ O que será considerado na avaliação?
 * Utilizar 5 tipos de teste de sua escolha de acordo com o estudado no K6 para as rotas individuais e um fluxo completo;
 
 ---
+
+<br>
+
+# Planejamento de Testes de Performance com K6 - ServeRest
+
+## **1. Objetivo**
+Realizar testes de performance utilizando K6 nas rotas `/usuarios`, `/login` e `/produtos` da ServeRest, abordando diferentes tipos de testes para avaliar o comportamento do sistema sob diferentes condições de carga.
+
+---
+
+## **2. Escopo**
+Serão realizados testes individuais e fluxos abrangentes para analisar a performance das seguintes rotas:
+
+* `/usuarios` (criação, listagem e remoção de usuários);
+
+* `/login` (autenticação de usuários);
+
+* `/produtos` (criação, listagem, e remoção de produtos).
+
+---
+
+## **3. Ferramentas Utilizadas**
+* K6 - Para criação e execução dos testes de performance;
+
+* Grafana - Para monitoramento e visualização de métricas;
+
+* Postman - Para testes manuais.
+
+---
+
+## **4. Tipos de Testes**
+Os seguintes testes serão aplicados:
+* **Teste de Smoke** - Verifica se as APIs principais estão respondendo corretamente com uma carga mínima.
+
+* **Teste de Carga** - Mede o desempenho sob uma carga esperada de usuários simultâneos.
+
+* **Teste de Pico** - Avalia o comportamento da aplicação quando submetida a picos de acesso.
+
+* **Teste de Stress** - Determina o limite do sistema, testando com uma carga além do esperado.
+
+* **Teste de Resistência** - Simula falhas e reinicializações para avaliar a estabilidade.
+
+---
+
+## **5. Cenários de Teste**
+* **Cenário 1 - Teste individual por rota:**
+    * /usuarios: Criar um usuário, listar usuários, listar usuário por id e remover usuário.
+
+    * /login: Realizar login com usuário válido.
+
+    * /produtos: Criar um produto, listar produtos, listar produto por id e remover produto.
+
+* **Cenário 2 - Fluxo abrangente:**
+    1. Criar um usuário.
+
+    2. Realizar login com esse usuário.
+
+    3. Criar um produto com o usuário autenticado.
+
+    4. Listar os produtos cadastrados.
+
+    5. Excluir o produto.
+
+    6. Excluir o usuário criado.
+
+---
+
+## **6. Métricas e Thresholds**
+Os seguintes indicadores serão monitorados:
+* Tempo de resposta: Tempo médio e percentil 95%.
+
+* Taxa de erro: Percentual de requisições malsucedidas.
+
+* Throughput: Quantidade de requisições processadas por segundo.
+
+* Tempo de conexão: Latência entre requisição e resposta.
+
+Os thresholds serão definidos para garantir que o tempo de resposta das rotas não ultrapasse 900 milissegundos para 95% das requisições e que a taxa de erro se mantenha abaixo de 5%.
+
+---
+
+## **7. Report das Execuções**
+
+
+
+---

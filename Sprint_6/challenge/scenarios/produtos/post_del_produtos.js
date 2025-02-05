@@ -32,6 +32,7 @@ function gerarProds() {
 
 export default function () {  
     let token = post_login(); // Obtém o token de autenticação
+    
     if (!token) {
         fail('Erro: Token de autenticação não foi obtido!');
     }
