@@ -331,12 +331,6 @@ Os testes iniciais serão limitados a 500 usuários na máquina local devido às
 
 ---
 
-### **10. Conclusão**
-
-Este planejamento visa garantir que a rota de usuários da ServeRest tenha um desempenho adequado sob diferentes cenários de carga. Os testes fornecerão insights valiosos para possíveis melhorias na aplicação.
-
----
-
 ## Planejamento de Testes de Performance - K6
 
 ### **1. Objetivo**
