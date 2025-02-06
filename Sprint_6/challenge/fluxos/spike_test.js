@@ -27,10 +27,10 @@ export function handleSummary(data) {
 export const options = {
     scenarios: {
         spike_test: {
-            executor: 'constant-vus',
+            executor: 'ramping-vus',
             startVUs: 50,
             stages: [
-                { duration: '1m', target: 300 }, // Aumento repentino de usuários
+                { duration: '1m', target: 500 }, // Aumento repentino de usuários
                 { duration: '1m', target: 50 },
             ],
         },

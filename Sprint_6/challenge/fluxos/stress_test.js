@@ -32,7 +32,7 @@ export const options = {
             stages: [
                 { duration: '1m', target: 100 }, // Aumenta para 200 usuários
                 { duration: '1m', target: 200 }, 
-                { duration: '1m', target: 300 }, 
+                { duration: '1m', target: 300 },
                 { duration: '1m', target: 400 }, // Carga extrema
                 { duration: '1m', target: 50 }, // Reduz rapidamente
             ],

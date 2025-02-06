@@ -98,19 +98,11 @@ Os thresholds serão definidos para garantir que o tempo de resposta das rotas n
 ## **7. Report das Execuções**
 
 ### **7.1. Smoke Test**
-* Usuários Simultâneos: 10;
+* Usuários Virtuais: 10;
 
 * Duração: 30 segundos;
 
 * Objetivo: Garantir que o sistema está operacional com carga mínima.
-
-```javascript
-smoke_test: {
-    executor: 'constant-vus',
-    vus: 10, // Pequeno número de usuários
-    duration: '30s', // Teste rápido
-},
-```
 
 #### **Resultados:**
 **HTML - Smoke Test:**
@@ -120,23 +112,11 @@ smoke_test: {
 ---
 
 ### **7.2. Load Test**
-* Usuários Simultâneos: 10 a 200;
+* Usuários Virtuais: 10 -> 50 -> 200 -> 10;
 
 * Duração: 4 minutos;
 
 * Objetivo: Avaliar o desempenho do sistema sob carga esperada.
-
-```javascript
-load_test: {
-    executor: 'ramping-vus',
-    startVUs: 10,
-    stages: [
-        { duration: '1m', target: 50 }, // Aumenta gradualmente para 50 usuários
-        { duration: '2m', target: 200 }, // Mantém a carga
-        { duration: '1m', target: 0 },  // Reduz a carga
-    ],
-},
-```
 
 #### **Resultados:**
 **HTML - Load Test:**
@@ -146,50 +126,25 @@ load_test: {
 ---
 
 ### **7.3. Spike Test**
-* Usuários Simultâneos: Aumento repentino de 50 para 300 usuários;
+* Usuários Simultâneos: Aumento repentino de 50 para 500 usuários;
 
 * Duração: 2 minutos;
 
 * Objetivo: Testar a resposta do sistema a picos abruptos de carga.
 
-```javascript
-spike_test: {
-    executor: 'constant-vus',
-    startVUs: 50,
-    stages: [
-        { duration: '1m', target: 300 }, // Aumento repentino de usuários
-        { duration: '1m', target: 50 },
-    ],
-},
-```
-
 #### **Resultados:**
 **HTML - Spike Test:**
 
-[Link HTML - Spike](/Sprint_6/challenge/fluxos/smoke_test.html)
+[Link HTML - Spike](/Sprint_6/challenge/fluxos/spike_test.html)
 
 ---
 
 ### **7.4. Stress Test**
-* Usuários Simultâneos: 50 a 400;
+* Usuários Simultâneos: 50 -> 100 -> 200 -> 300 -> 400 -> 50;
 
 * Duração: 5 minutos;
 
 * Objetivo: Determinar o ponto de falha e recuperação do sistema.
-
-```javascript
-stress_test: {
-    executor: 'ramping-vus',
-    startVUs: 50,
-    stages: [
-        { duration: '1m', target: 100 }, // Aumenta para 200 usuários
-        { duration: '1m', target: 200 }, 
-        { duration: '1m', target: 300 }, 
-        { duration: '1m', target: 400 }, // Carga extrema
-        { duration: '1m', target: 50 }, // Reduz rapidamente
-    ],
-},
-```
 
 #### **Resultados:**
 **HTML - Stress Test:**
@@ -199,29 +154,15 @@ stress_test: {
 ---
 
 ### **7.5. Soak Test**
-* Usuários Simultâneos: 20 a 400;
+* Usuários Simultâneos: 20 -> 100 -> 200 -> 400 -> 20;
 
 * Duração: 12 minutos;
 
 * Objetivo: Avaliar a estabilidade do sistema sob carga sustentada.
 
-```javascript
-soak_test: {
-    executor: 'ramping-vus',
-    startVUs: 20,
-    stages: [
-        { duration: '1m', target: 100 }, // Mantém carga constante
-        { duration: '2m', target: 200 },  
-        { duration: '2m', target: 400 },
-        { duration: '4m', target: 400 }, // Teste prolongado
-        { duration: '3m', target: 20 },
-    ],
-},
-```
-
 #### **Resultados:**
 **HTML - Soak Test:**
 
-[Link HTML - Soak](/Sprint_6/challenge/fluxos/smoke_test.html)
+[Link HTML - Soak](/Sprint_6/challenge/fluxos/soak_test.html)
 
 ---
