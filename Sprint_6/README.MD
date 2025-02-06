@@ -337,14 +337,14 @@ Este planejamento visa garantir que a rota de usuários da ServeRest tenha um de
 
 ---
 
-# Planejamento de Testes de Performance com K6 - ServeRest
+## Planejamento de Testes de Performance - K6
 
-## **1. Objetivo**
+### **1. Objetivo**
 Realizar testes de performance utilizando K6 nas rotas `/usuarios`, `/login` e `/produtos` da ServeRest, abordando diferentes tipos de testes para avaliar o comportamento do sistema sob diferentes condições de carga.
 
 ---
 
-## **2. Escopo**
+### **2. Escopo**
 Serão realizados testes individuais e fluxos abrangentes para analisar a performance das seguintes rotas:
 
 * `/usuarios` (criação, listagem e remoção de usuários);
@@ -355,7 +355,7 @@ Serão realizados testes individuais e fluxos abrangentes para analisar a perfor
 
 ---
 
-## **3. Ferramentas Utilizadas**
+### **3. Ferramentas Utilizadas**
 * K6 - Para criação e execução dos testes de performance;
 
 * Grafana - Para monitoramento e visualização de métricas;
@@ -364,7 +364,7 @@ Serão realizados testes individuais e fluxos abrangentes para analisar a perfor
 
 ---
 
-## **4. Tipos de Testes**
+### **4. Tipos de Testes**
 Os seguintes testes serão aplicados:
 * **Teste de Fumaça** - Verifica se as APIs principais estão respondendo corretamente com uma carga mínima.
 
@@ -378,13 +378,13 @@ Os seguintes testes serão aplicados:
 
 ---
 
-## **5. Cenários de Teste**
+### **5. Cenários de Teste**
 * **Cenário 1 - Teste individual por rota:**
-    * /usuarios: Criar um usuário, listar usuários, listar usuário por id e remover usuário.
+    * `/usuarios`: Criar um usuário, listar usuários, listar usuário por id e remover usuário.
 
-    * /login: Realizar login com usuário válido.
+    * `/login`: Realizar login com usuário válido.
 
-    * /produtos: Criar um produto, listar produtos, listar produto por id e remover produto.
+    * `/produtos`: Criar um produto, listar produtos, listar produto por id e remover produto.
 
 * **Cenário 2 - Fluxo abrangente:**
     1. Criar um usuário.
@@ -401,23 +401,23 @@ Os seguintes testes serão aplicados:
 
 ---
 
-## **6. Métricas e Thresholds**
+### **6. Métricas e Thresholds**
 Os seguintes indicadores serão monitorados:
-* Tempo de resposta: Tempo médio e percentil 95%.
+* **Tempo de resposta:** Tempo médio e percentil 95%.
 
-* Taxa de erro: Percentual de requisições malsucedidas.
+* **Taxa de erro:** Percentual de requisições malsucedidas.
 
-* Throughput: Quantidade de requisições processadas por segundo.
+* **Throughput:** Quantidade de requisições processadas por segundo.
 
-* Tempo de conexão: Latência entre requisição e resposta.
+* **Tempo de conexão:** Latência entre requisição e resposta.
 
 Os thresholds serão definidos para garantir que o tempo de resposta das rotas não ultrapasse 900 milissegundos para 95% das requisições e que a taxa de erro se mantenha abaixo de 5%.
 
 ---
 
-## **7. Report das Execuções**
+### **7. Report das Execuções**
 
-### **7.1. Teste de Fumaça**
+#### **7.1. Teste de Fumaça**
 * **Para testes individuais:**
     * Usuários Virtuais: 10;
 
@@ -428,9 +428,15 @@ Os thresholds serão definidos para garantir que o tempo de resposta das rotas n
 
     * Duração: 30 segundos;
 
-* Objetivo: Garantir que o sistema está operacional com carga mínima.
+* **Objetivo:** Garantir que o sistema está operacional com carga mínima.
 
 #### **Resultados:**
+**Fluxo Completo:**
+
+![Quantidade de Requisições](/Sprint_6/assets/smoke/reqs_smoke.jpg)
+
+![Fluxo Completo - Smoke](/Sprint_6/assets/smoke/completo_smoke.jpg)
+
 **Usuários:**
 
 ![Usuários - Smoke](/Sprint_6/assets/smoke/users_smoke.jpg)
@@ -443,23 +449,19 @@ Os thresholds serão definidos para garantir que o tempo de resposta das rotas n
 
 ![Login - Smoke](/Sprint_6/assets/smoke/login_smoke.jpg)
 
-**Completo:**
-
-![Fluxo Completo - Smoke](/Sprint_6/assets/smoke/completo_smoke.jpg)
-
 **Métricas Personalizadas:**
 
 ![Métricas - Smoke](/Sprint_6/assets/smoke/metrics_completo_smoke.jpg)
 
 **HTML - Teste de Fumaça:**
 
-[Link HTML - Fluxo Completo](/Sprint_6/challenge/fluxo_abrangente/smoke_test_completo.html)
+[Link HTML - Fluxo Completo](/Sprint_6/challenge/fluxo_completo/smoke_test_completo.html)
 
 [Link HTML - Fluxo Separados](/Sprint_6/challenge/fluxos/smoke_test.html)
 
 ---
 
-### **7.2. Teste de Carga**
+#### **7.2. Teste de Carga**
 * **Para testes individuais:**
     * Usuários Virtuais: 10 -> 50 -> 200 -> 0;
 
@@ -470,9 +472,15 @@ Os thresholds serão definidos para garantir que o tempo de resposta das rotas n
 
     * Duração: 2 minutos;
 
-* Objetivo: Avaliar o desempenho do sistema sob carga esperada.
+* **Objetivo:** Avaliar o desempenho do sistema sob carga esperada.
 
 #### **Resultados:**
+**Fluxo Completo:**
+
+![Quantidade de Requisições](/Sprint_6/assets/load/reqs_load.jpg)
+
+![Fluxo Completo - Load](/Sprint_6/assets/load/fluxo_completo_load.jpg)
+
 **Usuários:**
 
 ![Usuários - Load](/Sprint_6/assets/load/users_load.jpg)
@@ -485,23 +493,19 @@ Os thresholds serão definidos para garantir que o tempo de resposta das rotas n
 
 ![Login - Load](/Sprint_6/assets/load/login_load.jpg)
 
-**Completo:**
-
-![Fluxo Completo - Load](/Sprint_6/assets/load/fluxo_completo_load.jpg)
-
 **Métricas Personalizadas:**
 
 ![Métricas - Load](/Sprint_6/assets/load/metrics_completo_load.jpg)
 
 **HTML - Teste de Carga:**
 
-[Link HTML - Fluxo Completo](/Sprint_6/challenge/fluxo_abrangente/load_test_completo.html)
+[Link HTML - Fluxo Completo](/Sprint_6/challenge/fluxo_completo/load_test_completo.html)
 
 [Link HTML - Fluxo Separados](/Sprint_6/challenge/fluxos/load_test.html)
 
 ---
 
-### **7.3. Teste de Pico**
+#### **7.3. Teste de Pico**
 * **Para testes individuais:**
     * Usuários Simultâneos: Aumento repentino de 50 para 500 usuários;
 
@@ -512,9 +516,15 @@ Os thresholds serão definidos para garantir que o tempo de resposta das rotas n
 
     * Duração: 2 minutos;
 
-* Objetivo: Testar a resposta do sistema a picos abruptos de carga.
+* **Objetivo:** Testar a resposta do sistema a picos abruptos de carga.
 
 #### **Resultados:**
+**Fluxo Completo:**
+
+![Quantidade de Requisições](/Sprint_6/assets/spike/reqs_spike.jpg)
+
+![Fluxo Completo - Spike](/Sprint_6/assets/spike/fluxo_completo_spike.jpg)
+
 **Usuários:**
 
 ![Usuários - Spike](/Sprint_6/assets/spike/users_spike.jpg)
@@ -527,23 +537,19 @@ Os thresholds serão definidos para garantir que o tempo de resposta das rotas n
 
 ![Login - Spike](/Sprint_6/assets/spike/login_spike.jpg)
 
-**Completo:**
-
-![Fluxo Completo - Spike](/Sprint_6/assets/spike/fluxo_completo_spike.jpg)
-
 **Métricas Personalizadas:**
 
 ![Métricas - Spike](/Sprint_6/assets/spike/metrics_completo_spike.jpg)
 
 **HTML - Teste de Pico:**
 
-[Link HTML - Fluxo Completo](/Sprint_6/challenge/fluxo_abrangente/spike_test.js)
+[Link HTML - Fluxo Completo](/Sprint_6/challenge/fluxo_completo/spike_test.js)
 
 [Link HTML - Fluxo Separados](/Sprint_6/challenge/fluxos/spike_test.html)
 
 ---
 
-### **7.4. Teste de Estresse**
+#### **7.4. Teste de Estresse**
 * **Para testes individuais:**
     * Usuários Simultâneos: 50 -> 100 -> 200 -> 300 -> 400 -> 50;
 
@@ -554,9 +560,15 @@ Os thresholds serão definidos para garantir que o tempo de resposta das rotas n
 
     * Duração: 2 minutos e 30 segundos;
 
-* Objetivo: Determinar o ponto de falha e recuperação do sistema.
+* **Objetivo:** Determinar o ponto de falha e recuperação do sistema.
 
 #### **Resultados:**
+**Fluxo Completo:**
+
+![Quantidade de Requisições](/Sprint_6/assets/stress/reqs_stress.jpg)
+
+![Fluxo Completo - Stress](/Sprint_6/assets/stress/fluxo_completo_stress.jpg)
+
 **Usuários:**
 
 ![Usuários - Stress](/Sprint_6/assets/stress/users_stress.jpg)
@@ -569,23 +581,19 @@ Os thresholds serão definidos para garantir que o tempo de resposta das rotas n
 
 ![Login - Stress](/Sprint_6/assets/stress/login_stress.jpg)
 
-**Completo:**
-
-![Fluxo Completo - Stress](/Sprint_6/assets/stress/fluxo_completo_stress.jpg)
-
 **Métricas Personalizadas:**
 
 ![Métricas - Stress](/Sprint_6/assets/stress/metrics_completo_stress.jpg)
 
 **HTML - Teste de Estresse:**
 
-[Link HTML - Fluxo Completo](/Sprint_6/challenge/fluxo_abrangente/stress_test.html)
+[Link HTML - Fluxo Completo](/Sprint_6/challenge/fluxo_completo/stress_test.html)
 
 [Link HTML - Fluxo Separados](/Sprint_6/challenge/fluxos/stress_test.html)
 
 ---
 
-### **7.5. Teste de Resistência**
+#### **7.5. Teste de Resistência**
 * **Para testes individuais:**
     * Usuários Simultâneos: 50 -> 100 -> 200 -> 100;
 
@@ -596,9 +604,15 @@ Os thresholds serão definidos para garantir que o tempo de resposta das rotas n
 
     * Duração: 2 minutos e 30 segundos;
 
-* Objetivo: Avaliar a estabilidade do sistema sob carga sustentada.
+* **Objetivo:** Avaliar a estabilidade do sistema sob carga sustentada.
 
 #### **Resultados:**
+**Fluxo Completo:**
+
+![Quantidade de Requisições](/Sprint_6/assets/soak/reqs_soak.jpg)
+
+![Fluxo Completo - Stress](/Sprint_6/assets/soak/fluxo_completo_soak.jpg)
+
 **Usuários:**
 
 ![Usuários - Soak](/Sprint_6/assets/soak/users_soak.jpg)
@@ -611,16 +625,13 @@ Os thresholds serão definidos para garantir que o tempo de resposta das rotas n
 
 ![Login - Soak](/Sprint_6/assets/soak/login_soak.jpg)
 
-**Completo:**
-
-![Fluxo Completo - Stress](/Sprint_6/assets/soak/fluxo_completo_soak.jpg)
-
 **Métricas Personalizadas:**
 
 ![Métricas - Stress](/Sprint_6/assets/soak/metrics_completo_soak.jpg)
 
 **HTML - Teste de Resistência:**
-[Link HTML - Fluxo Completo](/Sprint_6/challenge/fluxo_abrangente/soak_test_completo.html)
+
+[Link HTML - Fluxo Completo](/Sprint_6/challenge/fluxo_completo/soak_test_completo.html)
 
 [Link HTML - Fluxo Separados](/Sprint_6/challenge/fluxos/soak_test.html)
 
