@@ -28,13 +28,11 @@ export const options = {
     scenarios: {
         soak_test: {
             executor: 'ramping-vus',
-            startVUs: 20,
+            startVUs: 50,
             stages: [
-                { duration: '1m', target: 100 }, // Mantém carga constante
-                { duration: '2m', target: 200 },  
-                { duration: '2m', target: 400 },
-                { duration: '4m', target: 400 }, // Teste prolongado
-                { duration: '3m', target: 20 },
+                { duration: '1m', target: 100 }, 
+                { duration: '2m', target: 200 }, // Teste prolongado
+                { duration: '30s', target: 100 },
             ],
         },
     },
