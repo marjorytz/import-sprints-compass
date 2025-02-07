@@ -462,7 +462,7 @@ Os thresholds serão definidos para garantir que o tempo de resposta das rotas n
     * Duração: 4 minutos;
 
 * **Para o fluxo completo:**
-    * Usuários Simultâneos: 10 -> 20 -> 50 -> 20;
+    * Usuários Virtuais: 10 -> 20 -> 50 -> 20;
 
     * Duração: 2 minutos;
 
@@ -501,12 +501,12 @@ Os thresholds serão definidos para garantir que o tempo de resposta das rotas n
 
 #### **7.3. Teste de Pico**
 * **Para testes individuais:**
-    * Usuários Simultâneos: Aumento repentino de 50 para 500 usuários;
+    * Usuários Virtuais: Aumento repentino de 50 para 500 usuários;
 
     * Duração: 2 minutos;
 
 * **Para o fluxo completo:**
-    * Usuários Simultâneos: Aumento repentino de 50 para 200 usuários;
+    * Usuários Virtuais: Aumento repentino de 50 para 200 usuários;
 
     * Duração: 2 minutos;
 
@@ -545,12 +545,12 @@ Os thresholds serão definidos para garantir que o tempo de resposta das rotas n
 
 #### **7.4. Teste de Estresse**
 * **Para testes individuais:**
-    * Usuários Simultâneos: 50 -> 100 -> 200 -> 300 -> 400 -> 50;
+    * Usuários Virtuais: 50 -> 100 -> 200 -> 300 -> 400 -> 50;
 
     * Duração: 5 minutos;
 
 * **Para o fluxo completo:**
-    * Usuários Simultâneos: 50 -> 100 -> 150 -> 50;
+    * Usuários Virtuais: 50 -> 100 -> 150 -> 50;
 
     * Duração: 2 minutos e 30 segundos;
 
@@ -589,12 +589,12 @@ Os thresholds serão definidos para garantir que o tempo de resposta das rotas n
 
 #### **7.5. Teste de Resistência**
 * **Para testes individuais:**
-    * Usuários Simultâneos: 50 -> 100 -> 200 -> 100;
+    * Usuários Virtuais: 50 -> 100 -> 200 -> 100;
 
     * Duração: 3 minutos e 30 segundos;
 
 * **Para o fluxo completo:**
-    * Usuários Simultâneos: 10 -> 30 -> 50 -> 100 -> 20;
+    * Usuários Virtuais: 10 -> 30 -> 50 -> 100 -> 20;
 
     * Duração: 2 minutos e 30 segundos;
 
@@ -629,4 +629,4 @@ Os thresholds serão definidos para garantir que o tempo de resposta das rotas n
 
 [Link HTML - Fluxo Separados](/Sprint_6/challenge/fluxos/soak_test.html)
 
----
+--- 
