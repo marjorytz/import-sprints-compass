@@ -6,7 +6,7 @@ const BASE_URL = 'http://localhost:3000';
 
 export const options = {
     vus: 1,
-    duration: '10s',
+    duration: '1s',
 };
 
 const data = new SharedArray('Users', function () {
@@ -15,6 +15,23 @@ const data = new SharedArray('Users', function () {
 
     return jsonData.users;
 });
+
+const payload = {
+    "nome": "Fulano da Silva",
+    "email": "beltrano@qa.com",
+    "password": "teste",
+    "administrador": "true" 
+}
+
+export function setup() {
+    const res = http.post(`${BASE_URL}/usuarios`, payload);
+    
+    check(res, {
+        'is status 201': (r) => r.status === 201
+    })
+
+    return { responseData: res.json() }
+}
 
 export default () => {
     let usersIndex = __ITER % data.length;
@@ -27,4 +44,14 @@ export default () => {
     });
 
     sleep(1);
+}
+
+export function teardown (responseData) {
+    const userId = responseData.responseData._id;
+
+    const res = http.del(`${BASE_URL}/usuarios/${userId}`)
+    
+    check(res, {
+        'is status 200': (r) => r.status === 200
+    })
 }
