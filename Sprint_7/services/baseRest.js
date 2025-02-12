@@ -1,5 +1,5 @@
 import http from 'k6/http';
-import { BaseService } from './baseService';
+import { BaseService } from '../services/baseService.js';
 
 export class BaseRest extends BaseService {
     constructor(base_uri) {

@@ -1,26 +1,8 @@
-const { faker } = require('@faker-js/faker');
-const fs = require('fs');
+import faker from "https://cdnjs.cloudflare.com/ajax/libs/Faker/3.1.0/faker.min.js";
 
-function generateUser() {
-    return {
-        nome: faker.person.fullName(),
-        email: faker.internet.email(),
-        password: faker.internet.password(8),
-        administrador: faker.datatype.boolean().toString()
-    };
-}
-
-// Gerar múltiplos usuários
-function generateUsers(qtd) {
-    const users = [];
-    for (let i = 0; i < qtd; i++) {
-        users.push(generateUser());
-    }
-    return users;
-}
-
-// Salvar em um arquivo JSON
-const users = generateUsers(50); // Gera 50 usuários
-fs.writeFileSync('dynamic/users.json', JSON.stringify(users, null, 2));
-
-console.log('Arquivo de usuários gerado com sucesso!');
+export const fakerUserData = () => ({
+    nome: faker.name.firstName() + ' ' + faker.name.lastName(), // Gera o nome completo
+    email: new Date().getTime() + faker.internet.email(), // Gera email aleatório com base na hora
+    password: faker.internet.password(), // Gera uma senha aleatória
+    administrador: 'true',
+});

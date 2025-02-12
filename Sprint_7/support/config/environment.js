@@ -10,7 +10,7 @@ export const testConfig = {
     },
 
     options: {
-        fuamca: {
+        fumaca: {
             vus: 5,
             duration: '30s',
             thresholds: {
