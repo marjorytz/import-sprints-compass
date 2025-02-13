@@ -5,7 +5,7 @@ const base_uri = testConfig.environment.hml.url;
 const baseRest = new BaseRest(base_uri);
 const baseChecks = new BaseChecks();
 
-// export const options = testConfig.options.fumaca;
+export const options = testConfig.options.fumaca;
 
 export function setup () {
     // Criando um usuário e cadastrando

@@ -5,7 +5,7 @@ const base_uri = testConfig.environment.hml.url;
 const baseRest = new BaseRest(base_uri);
 const baseChecks = new BaseChecks();
 
-// export const options = testConfig.options.fumaca;
+export const options = testConfig.options.resistencia;
 
 export function setup () {
     // Criando um usuário e cadastrando
@@ -39,17 +39,14 @@ export function setup () {
     return { userId, token, productId };
 }
 
-
 export default (data) => {
-    const updatePayload = fakerProdData();
+    
+    const getRes = baseRest.get(ENDPOINTS.PRODUCTS_ENDPOINT + `/${data.productId}`, { 'Authorization': `${data.token}` });
 
-    // Requisição PUT
-    const putRes = baseRest.put(ENDPOINTS.PRODUCTS_ENDPOINT + `/${data.productId}`, updatePayload, { 'Authorization': `${data.token}` });
-
-    baseChecks.checkStatusCode(putRes, 200);
-    baseChecks.checkResponseNotEmpty(putRes);
-    baseChecks.checkResponseSize(putRes, 5000); 
-    baseChecks.checkResponseTime(putRes, 1000);
+    baseChecks.checkStatusCode(getRes, 200);
+    baseChecks.checkResponseNotEmpty(getRes);
+    baseChecks.checkResponseSize(getRes, 5000); 
+    baseChecks.checkResponseTime(getRes, 2000);
 
     sleep(1);
 };

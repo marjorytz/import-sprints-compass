@@ -5,7 +5,7 @@ const base_uri = testConfig.environment.hml.url;
 const baseRest = new BaseRest(base_uri);
 const baseChecks = new BaseChecks();
 
-// export const options = testConfig.options.fumaca;
+export const options = testConfig.options.estresse;
 
 export function setup () {
     // Cria um usuário utilizando o faker
@@ -17,15 +17,17 @@ export function setup () {
     // Checa se o statusCode é igual a 201
     baseChecks.checkStatusCode(postRes, 201);
     const userId = postRes.json()._id; // Salva a ID do usuário criado
-
+    
     console.log(`SETUP - user com ID ${userId}`);
     // Retorna a ID para a exclusão no teardown
     return { userId };
 }
 
-export default () => {
+export default (data) => {
     // Requisição GET
-    const getRes = baseRest.get(ENDPOINTS.USER_ENDPOINT);
+    const getRes = baseRest.get(ENDPOINTS.USER_ENDPOINT + `/${data.userId}`);
+
+    console.log(`PRINCIPAL - user com ID ${data.userId}`);
 
     // Checks criados na BaseChecks
     baseChecks.checkStatusCode(getRes, 200);
