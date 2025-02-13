@@ -27,7 +27,6 @@ export class BaseRest extends BaseService {
     del(endpoint, headers = {}, params = {}) {
         let uri = this.base_uri + endpoint ;
         let options = this.buildOptions(headers, params)
-        console.log(options)
         return http.del(uri, null, options)
     }
 

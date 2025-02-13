@@ -4,5 +4,5 @@ export const fakerProdData = () => ({
     nome: new Date().getTime() + ' ' + faker.commerce.productName(),
     preco: faker.commerce.price(1, 1000),
     descricao: faker.commerce.productName(),
-    quantidade: 99,
+    quantidade: 9999999,
 })
