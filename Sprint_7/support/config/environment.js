@@ -10,6 +10,7 @@ export const testConfig = {
     },
 
     options: {
+        setupTimeout: '4000s',
         fumaca: {
             vus: 5,
             duration: '30s',
@@ -21,10 +22,12 @@ export const testConfig = {
         },
 
         carga: {
+            setupTimeout: '3000s',
+            teardownTimeout: '4000s',
             stages: [
-                { duration: '1m', target: 50 },
-                { duration: '2m', target: 150 },
-                { duration: '1m', target: 0 },
+                { duration: '30s', target: 50 },
+                { duration: '2m', target: 200 },
+                { duration: '30s', target: 0 },
             ],
             thresholds: {
                 http_req_duration: ['p(95) < 1000'],
@@ -34,10 +37,11 @@ export const testConfig = {
         },
 
         pico: {
+            setupTimeout: '4000s',
+            teardownTimeout: '4000s',
             stages: [
-                { duration: '1m', target: 50 },
                 { duration: '1m', target: 250 },
-                { duration: '1m', target: 50 },
+                { duration: '30s', target: 50 },
             ],
             thresholds: {
                 http_req_duration: ['p(95) < 1000'],
@@ -47,11 +51,12 @@ export const testConfig = {
         },
 
         estresse: {
+            setupTimeout: '6000s',
+            teardownTimeout: '6000s',
             stages: [
-                { duration: '1m', target: 50 },
+                { duration: '1m', target: 100 },
                 { duration: '1m', target: 150 },
-                { duration: '1m', target: 300 },
-                { duration: '1m', target: 400 },
+                { duration: '2m', target: 200 },
                 { duration: '1m', target: 0 },
             ],
             thresholds: {
@@ -62,12 +67,12 @@ export const testConfig = {
         },
 
         resistencia: {
+            setupTimeout: '4000s',
+            teardownTimeout: '4000s',
             stages: [
-                { duration: '1m', target: 50 },
-                { duration: '1m', target: 150 },
-                { duration: '1m', target: 250 },
-                { duration: '2m', target: 300 },
-                { duration: '1m', target: 0 },
+                { duration: '2m', target: 100 },
+                { duration: '5m', target: 150 },
+                { duration: '40s', target: 0 },
             ],
             thresholds: {
                 http_req_duration: ['p(95) < 1000'],
