@@ -1,12 +1,19 @@
 import { sleep } from 'k6';
 import exec from 'k6/execution';
 import { BaseChecks, BaseRest, ENDPOINTS, testConfig, fakerUserData, fakerProdData } from '../../../support/base/baseTest.js';
+import { htmlReport } from 'https://raw.githubusercontent.com/benc-uk/k6-reporter/main/dist/bundle.js';
 
 const base_uri = testConfig.environment.hml.url;
 const baseRest = new BaseRest(base_uri);
 const baseChecks = new BaseChecks();
 
-export const options = testConfig.options.pico;
+export const options = testConfig.options.spikeCarts;
+
+export function handleSummary(data) {
+    return {
+        "POST_TesteSpike.html": htmlReport(data),
+    };
+}  
 
 export function setup() {
     // Array para armazenar usuarios
@@ -14,7 +21,7 @@ export function setup() {
     let users = [];
     let tokens = [];
 
-    for (let i = 0; i < 100; i++) {
+    for (let i = 0; i < 3000; i++) {
         const userPayload = fakerUserData();
 
         // Requisição POST, cria um usuário

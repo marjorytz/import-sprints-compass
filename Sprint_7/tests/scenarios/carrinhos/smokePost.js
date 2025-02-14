@@ -1,12 +1,19 @@
 import { sleep } from 'k6';
 import exec from 'k6/execution';
 import { BaseChecks, BaseRest, ENDPOINTS, testConfig, fakerUserData, fakerProdData } from '../../../support/base/baseTest.js';
+import { htmlReport } from 'https://raw.githubusercontent.com/benc-uk/k6-reporter/main/dist/bundle.js';
 
 const base_uri = testConfig.environment.hml.url;
 const baseRest = new BaseRest(base_uri);
 const baseChecks = new BaseChecks();
 
-export const options = testConfig.options.fumaca;
+export const options = testConfig.options.smokeCarts;
+
+export function handleSummary(data) {
+    return {
+        "POST_TesteSmoke.html": htmlReport(data),
+    };
+}  
 
 export function setup() {
     // Array para armazenar usuarios
@@ -14,7 +21,7 @@ export function setup() {
     let users = [];
     let tokens = [];
 
-    for (let i = 0; i < 100; i++) {
+    for (let i = 0; i < 500; i++) {
         const userPayload = fakerUserData();
 
         // Requisição POST, cria um usuário
@@ -58,7 +65,7 @@ export function teardown(data) {
         const delCartRes = baseRest.del(ENDPOINTS.CARTS_ENDPOINT + '/concluir-compra', { 'Authorization': `${data.tokens[i]}` });
         baseChecks.checkStatusCode(delCartRes, 200);
 
-        console.log(`TEARDOWN - Deletando carrinho com ID ${data.carrinhoId}`);
+        console.log(`TEARDOWN - Deletando carrinho com ID ${data.carrinhoId[i]}`);
     };
 
     const delProdRes = baseRest.del(`${ENDPOINTS.PRODUCTS_ENDPOINT}/${data.productId}`, { 'Authorization': ` ${data.tokens[0]}` });
@@ -69,6 +76,6 @@ export function teardown(data) {
         const delUserRes = baseRest.del(ENDPOINTS.USER_ENDPOINT + `/${data.users[i]}`);
         baseChecks.checkStatusCode(delUserRes, 200);
 
-        console.log(`TEARDOWN - Deletando usuário com ID ${data.userId}`);
+        console.log(`TEARDOWN - Deletando usuário com ID ${data.userId[i]}`);
     }
 }
