@@ -491,6 +491,8 @@ Os thresholds serão definidos para garantir que o tempo de resposta das rotas n
 
 **Carrinhos:**
 
+**HTML - Teste de Fumaça:**
+
 ---
 
 #### **7.3. Teste de Pico**
