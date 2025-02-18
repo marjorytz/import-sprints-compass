@@ -457,7 +457,7 @@ Os thresholds serão definidos para garantir que o tempo de resposta das rotas n
 
 ![Fluxo completo - Smoke](/Sprint_7/assets/fluxo/fluxo_smoke.jpg)
 
-**Usuários:**
+**POST - Usuários:**
 
 ![Usuários - Smoke](/Sprint_7/assets/users/users_smoke.jpg)
 
@@ -465,11 +465,11 @@ Os thresholds serão definidos para garantir que o tempo de resposta das rotas n
 
 ![Login - Smoke](/Sprint_7/assets/login/login_smoke.jpg)
 
-**Produtos:**
+**POST - Produtos:**
 
 ![Produtos - Smoke](/Sprint_7/assets/prods/prods_smoke.jpg)
 
-**Carrinhos:**
+**POST - Carrinhos:**
 
 ![Carrinhos - Smoke](/Sprint_7/assets/carts/carts_smoke.jpg)
 
@@ -493,7 +493,7 @@ Os thresholds serão definidos para garantir que o tempo de resposta das rotas n
 
 ![Fluxo completo - Load](/Sprint_7/assets/fluxo/fluxo_load.jpg)
 
-**Usuários:**
+**DELETE - Usuários:**
 
 ![Usuários - Load](/Sprint_7/assets/users/users_load.jpg)
 
@@ -501,11 +501,11 @@ Os thresholds serão definidos para garantir que o tempo de resposta das rotas n
 
 ![Login - Load](/Sprint_7/assets/login/login_load.jpg)
 
-**Produtos:**
+**DELETE - Produtos:**
 
 ![Produtos - Load](/Sprint_7/assets/prods/prods_load.jpg)
 
-**Carrinhos:**
+**DELETE - Carrinhos:**
 
 ![Carrinhos - Load](/Sprint_7/assets/carts/carts_load.jpg)
 
@@ -527,23 +527,23 @@ Os thresholds serão definidos para garantir que o tempo de resposta das rotas n
 #### **Resultados:**
 **Fluxo Completo:**
 
-![Fluxo completo - Load](/Sprint_7/assets/fluxo/fluxo_spike.jpg)
+![Fluxo completo - Spike](/Sprint_7/assets/fluxo/fluxo_spike.jpg)
 
-**Usuários:**
+**PUT - Usuários:**
 
-![Usuários - Load](/Sprint_7/assets/users/users_spike.jpg)
+![Usuários - Spike](/Sprint_7/assets/users/users_spike.jpg)
 
 **Login:**
 
-![Login - Load](/Sprint_7/assets/login/login_spike.jpg)
+![Login - Spike](/Sprint_7/assets/login/login_spike.jpg)
 
-**Produtos:**
+**PUT - Produtos:**
 
-![Produtos - Load](/Sprint_7/assets/prods/prods_spike.jpg)
+![Produtos - Spike](/Sprint_7/assets/prods/prods_spike.jpg)
 
-**Carrinhos:**
+**POST - Carrinhos:**
 
-![Carrinhos - Load](/Sprint_7/assets/carts/carts_spike.jpg)
+![Carrinhos - Spike](/Sprint_7/assets/carts/carts_spike.jpg)
 
 ---
 
@@ -558,23 +558,23 @@ Os thresholds serão definidos para garantir que o tempo de resposta das rotas n
 #### **Resultados:**
 **Fluxo Completo:**
 
-![Fluxo completo - Load](/Sprint_7/assets/fluxo/fluxo_stress.jpg)
+![Fluxo completo - Stress](/Sprint_7/assets/fluxo/fluxo_stress.jpg)
 
-**Usuários:**
+**GET - Usuários:**
 
-![Usuários - Load](/Sprint_7/assets/users/users_stress.jpg)
+![Usuários - Stress](/Sprint_7/assets/users/users_stress.jpg)
 
 **Login:**
 
-![Login - Load](/Sprint_7/assets/login/login_stress.jpg)
+![Login - Stress](/Sprint_7/assets/login/login_stress.jpg)
 
-**Produtos:**
+**GET - Produtos:**
 
-![Produtos - Load](/Sprint_7/assets/prods/prods_stress.jpg)
+![Produtos - Stress](/Sprint_7/assets/prods/prods_stress.jpg)
 
-**Carrinhos:**
+**GET - Carrinhos:**
 
-![Carrinhos - Load](/Sprint_7/assets/carts/carts_stress.jpg)
+![Carrinhos - Stress](/Sprint_7/assets/carts/carts_stress.jpg)
 
 ---
 
@@ -589,22 +589,22 @@ Os thresholds serão definidos para garantir que o tempo de resposta das rotas n
 #### **Resultados:**
 **Fluxo Completo:**
 
-![Fluxo completo - Load](/Sprint_7/assets/fluxo/fluxo_soak.jpg)
+![Fluxo completo - Soak](/Sprint_7/assets/fluxo/fluxo_soak.jpg)
 
-**Usuários:**
+**GET ID - Usuários:**
 
-![Usuários - Load](/Sprint_7/assets/users/users_soak.jpg)
+![Usuários - Soak](/Sprint_7/assets/users/users_soak.jpg)
 
 **Login:**
 
-![Login - Load](/Sprint_7/assets/login/login_soak.jpg)
+![Login - Soak](/Sprint_7/assets/login/login_soak.jpg)
 
-**Produtos:**
+**GET ID - Produtos:**
 
-![Produtos - Load](/Sprint_7/assets/prods/prods_soak.jpg)
+![Produtos - Soak](/Sprint_7/assets/prods/prods_soak.jpg)
 
-**Carrinhos:**
+**GET ID - Carrinhos:**
 
-![Carrinhos - Load](/Sprint_7/assets/carts/carts_soak.jpg)
+![Carrinhos - Soak](/Sprint_7/assets/carts/carts_soak.jpg)
 
 --- 
