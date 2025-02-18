@@ -455,15 +455,23 @@ Os thresholds serão definidos para garantir que o tempo de resposta das rotas n
 #### **Resultados:**
 **Fluxo Completo:**
 
+![Fluxo completo - Smoke](/Sprint_7/assets/fluxo/fluxo_smoke.jpg)
+
 **Usuários:**
+
+![Usuários - Smoke](/Sprint_7/assets/users/users_smoke.jpg)
 
 **Login:**
 
+![Login - Smoke](/Sprint_7/assets/login/login_smoke.jpg)
+
 **Produtos:**
+
+![Produtos - Smoke](/Sprint_7/assets/prods/prods_smoke.jpg)
 
 **Carrinhos:**
 
-**HTML - Teste de Fumaça:**
+![Carrinhos - Smoke](/Sprint_7/assets/carts/carts_smoke.jpg)
 
 ---
 
@@ -483,15 +491,23 @@ Os thresholds serão definidos para garantir que o tempo de resposta das rotas n
 #### **Resultados:**
 **Fluxo Completo:**
 
+![Fluxo completo - Load](/Sprint_7/assets/fluxo/fluxo_load.jpg)
+
 **Usuários:**
+
+![Usuários - Load](/Sprint_7/assets/users/users_load.jpg)
 
 **Login:**
 
+![Login - Load](/Sprint_7/assets/login/login_load.jpg)
+
 **Produtos:**
+
+![Produtos - Load](/Sprint_7/assets/prods/prods_load.jpg)
 
 **Carrinhos:**
 
-**HTML - Teste de Fumaça:**
+![Carrinhos - Load](/Sprint_7/assets/carts/carts_load.jpg)
 
 ---
 
@@ -511,15 +527,23 @@ Os thresholds serão definidos para garantir que o tempo de resposta das rotas n
 #### **Resultados:**
 **Fluxo Completo:**
 
+![Fluxo completo - Load](/Sprint_7/assets/fluxo/fluxo_spike.jpg)
+
 **Usuários:**
+
+![Usuários - Load](/Sprint_7/assets/users/users_spike.jpg)
 
 **Login:**
 
+![Login - Load](/Sprint_7/assets/login/login_spike.jpg)
+
 **Produtos:**
+
+![Produtos - Load](/Sprint_7/assets/prods/prods_spike.jpg)
 
 **Carrinhos:**
 
-**HTML - Teste de Fumaça:**
+![Carrinhos - Load](/Sprint_7/assets/carts/carts_spike.jpg)
 
 ---
 
@@ -534,15 +558,23 @@ Os thresholds serão definidos para garantir que o tempo de resposta das rotas n
 #### **Resultados:**
 **Fluxo Completo:**
 
+![Fluxo completo - Load](/Sprint_7/assets/fluxo/fluxo_stress.jpg)
+
 **Usuários:**
+
+![Usuários - Load](/Sprint_7/assets/users/users_stress.jpg)
 
 **Login:**
 
+![Login - Load](/Sprint_7/assets/login/login_stress.jpg)
+
 **Produtos:**
+
+![Produtos - Load](/Sprint_7/assets/prods/prods_stress.jpg)
 
 **Carrinhos:**
 
-**HTML - Teste de Fumaça:**
+![Carrinhos - Load](/Sprint_7/assets/carts/carts_stress.jpg)
 
 ---
 
@@ -557,14 +589,22 @@ Os thresholds serão definidos para garantir que o tempo de resposta das rotas n
 #### **Resultados:**
 **Fluxo Completo:**
 
+![Fluxo completo - Load](/Sprint_7/assets/fluxo/fluxo_soak.jpg)
+
 **Usuários:**
+
+![Usuários - Load](/Sprint_7/assets/users/users_soak.jpg)
 
 **Login:**
 
+![Login - Load](/Sprint_7/assets/login/login_soak.jpg)
+
 **Produtos:**
+
+![Produtos - Load](/Sprint_7/assets/prods/prods_soak.jpg)
 
 **Carrinhos:**
 
-**HTML - Teste de Fumaça:**
+![Carrinhos - Load](/Sprint_7/assets/carts/carts_soak.jpg)
 
 --- 
