@@ -1,0 +1,20 @@
+{
+    "usuarios": [
+        {
+            "email": "fulano@qa.com",
+            "password": "teste"
+        },
+        {
+            "email": "beltrano@qa.com",
+            "password": "teste@123"
+        },
+        {
+            "email": "ciclano@qa.com",
+            "password": "teste@123"
+        },
+        {
+            "email": "marjory@compass.com",
+            "password": "teste@123"
+        }
+    ]
+}
