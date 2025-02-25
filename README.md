@@ -106,6 +106,7 @@ O repositório está organizado em pastas, uma para cada sprint. Segue o detalha
 * Testes de API: Postman, Swagger, Mocha e Chai, JMeter, K6.
 
 * Colaboração: Mapas mentais, User Stories, Jira.
+* Colaboração: Mapas mentais, User Stories, Jira.
 
 ## Como Contribuir
 Clone o repositório:
