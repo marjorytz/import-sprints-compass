@@ -26,6 +26,23 @@ O repositório está organizado em pastas, uma para cada sprint. Segue o detalha
     ├── assets
     ├── Dias
     ├── README.md
+    📂 Sprint_5
+    ├── assets
+    ├── Dias
+    ├── README.md
+    📂 Sprint_6
+    ├── assets
+    ├── challenge
+    ├── Dias
+    ├── README.md
+    📂 Sprint_7
+    ├── assets
+    ├── data
+    ├── dias_resumos
+    ├── services
+    ├── support
+    ├── tests
+    ├── README.md
 ├── README.md
 ```
 
@@ -47,7 +64,7 @@ O repositório está organizado em pastas, uma para cada sprint. Segue o detalha
 ### Sprint 3 - Planejamento e Análise de Testes Análise, Planejamento e Execução de Testes
 * Objetivo: Planejamento e Análise de Testes, execução de testes em APIs REST complementando a Sprint 2.
 
-* Principais Tópicos DoR, DoD & Acceptance Criteria, Gestão de Issues.
+* Principais Tópicos: DoR, DoD & Acceptance Criteria, Gestão de Issues.
 
 * Entrega: Planejamento de testes, mapas mentais, requests no Postman.
 
@@ -58,12 +75,33 @@ O repositório está organizado em pastas, uma para cada sprint. Segue o detalha
 
 * Entrega: Planejamento da rota /carrinhos, calculadora com métodos e seus testes utilizando Mocha e Chai.
 
+### Sprint 5 - Fundamentos de Testes de Performance
+* Objetivo: Testar a performance da API ServeRest usando JMeter, incluindo estresse, carga e pico.
+
+* Principais Tópicos: JMeter, volumetria, métricas e análise de resultados.
+
+* Entrega: Plano de testes atualizado, scripts para /usuarios, /login, /produtos e /carrinhos, execução e relatório dos testes.
+
+### Sprint 6 - Primeiros passos com K6
+* Objetivo: Implementar testes de performance na API ServeRest usando K6.
+
+* Principais Tópicos: K6 CLI, thresholds, validações com K6.
+
+* Entrega: Scripts K6 para /usuarios, /login e /produtos, incluindo testes individuais e fluxos abrangentes.
+
+### Sprint 7 - Avançando com K6
+* Objetivo: Aprimorar testes de performance na API ServeRest com uma estrutura organizada no K6.
+
+* Principais Tópicos: Estrutura de projeto, ciclo de vida dos testes, BaseService, BaseRest, centralização de checks, constants.js.
+
+* Entrega: Scripts K6 para /usuarios, /login, /produtos e /carrinhos, incluindo testes individuais (smoke, load, stress, etc.) e fluxos abrangentes completos.
+
 ## Tecnologias e Ferramentas Utilizadas
 * Versionamento: Git, GitLab.
 
 * Banco de dados: PostgreSQL, MongoDB.
 
-* Testes de API: Postman, Swagger, Mocha e Chai.
+* Testes de API: Postman, Swagger, Mocha e Chai, JMeter, K6.
 
 * Colaboração: Mapas mentais, User Stories, Jira.
 
