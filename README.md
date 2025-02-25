@@ -3,6 +3,8 @@
 ## Introdução
 Me chamo Marjory Ane Toazza, estou cursando Bacharelado em Ciência da Computação no IFSul - Passo Fundo, tenho 20 anos, sou de Ipiranga do Sul, concluí o Ensino Médio no IFRS - Campus Sertão como Técnica em Manutenção e Suporte em Informática integrado ao Ensino Médio. Estou participando de um programa de bolsas da Compass UOL, sobre Qualidade de Software (QA).
 
+Me chamo Marjory Ane Toazza, estou cursando Bacharelado em Ciência da Computação no IFSul - Passo Fundo, tenho 20 anos, sou de Ipiranga do Sul, concluí o Ensino Médio no IFRS - Campus Sertão como Técnica em Manutenção e Suporte em Informática integrado ao Ensino Médio. Estou participando de um programa de bolsas da Compass UOL, sobre Qualidade de Software (QA).
+
 Este repositório contém os materiais, códigos, estudos e relatórios desenvolvidos durante as 8 sprints do programa de formação em Qualidade de Software (QA). Cada sprint aborda diferentes tópicos essenciais para o desenvolvimento de habilidades em QA, com foco em planejamento, execução e análise de testes.
 
 ## Estrutura do Repositório
@@ -122,6 +124,12 @@ git push origin nome_da_branch
 ```
 
 # Autores
+**Nome:** Marjory Ane Toazza
+
+**Curso:** Ciência da Computação 
+
+**Instituição:** IFSul - Campus Passo Fundo 
+
 **Nome:** Marjory Ane Toazza
 
 **Curso:** Ciência da Computação 
